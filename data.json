@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 37,
+ "seq": 38,
  "cap": {
   "reprise": true,
   "depuis": "2026-11-18"
@@ -2563,6 +2563,160 @@
     "progression": "Curl 15 → 15,8 kg (15/12/12/10). Tirage poitrine machine 41/41/46 (28/10) → 41 puis 45 ×3, avec 12 reps à la dernière. Tirage vertical 61 kg à 10/10/10/8 (contre 12/10/10/10 le 18/11), triceps 24 kg à 12/10/10/10 (contre 24,7 ×12).",
     "plus": "Vis-à-vis à 6,8 kg ×12 sur les 4 séries : monte d'un cran la prochaine fois. Militaire tenu à 36 kg sans forcer la charge.",
     "moins": "Tirage vertical et triceps un peu en dessous du 18/11 : fatigue possible après le vélo appuyé de la veille. Militaire à 3 séries seulement. Sans face pull, rien ne travaille l'arrière d'épaule : glisse-le en superset avec le militaire si le temps manque."
+   }
+  },
+  {
+   "id": "s38",
+   "sport": "muscu",
+   "status": "fait",
+   "date": "2026-12-01",
+   "title": "Upper 1",
+   "prog": "U1",
+   "sets": {
+    "0": [
+     [
+      {
+       "kg": "26",
+       "r": "12"
+      },
+      {
+       "kg": "26",
+       "r": "10"
+      },
+      {
+       "kg": "26",
+       "r": "10"
+      },
+      {
+       "kg": "26",
+       "r": "12"
+      }
+     ]
+    ],
+    "1": [
+     [
+      {
+       "kg": "54,3",
+       "r": "12"
+      },
+      {
+       "kg": "54,3",
+       "r": "10"
+      },
+      {
+       "kg": "54,3",
+       "r": "10"
+      },
+      {
+       "kg": "54,3",
+       "r": "9"
+      }
+     ]
+    ],
+    "2": [
+     [
+      {
+       "kg": "25",
+       "r": "12"
+      },
+      {
+       "kg": "25",
+       "r": "12"
+      },
+      {
+       "kg": "25",
+       "r": "10"
+      }
+     ]
+    ],
+    "3": [
+     [
+      {
+       "kg": "4,5",
+       "r": "15"
+      },
+      {
+       "kg": "4,5",
+       "r": "12"
+      },
+      {
+       "kg": "4,5",
+       "r": "12"
+      },
+      {
+       "kg": "4,5",
+       "r": "12"
+      }
+     ]
+    ],
+    "4": [
+     [
+      {
+       "kg": "18",
+       "r": "12"
+      },
+      {
+       "kg": "20",
+       "r": "12"
+      },
+      {
+       "kg": "20",
+       "r": "12"
+      },
+      {
+       "kg": "20",
+       "r": "12"
+      }
+     ],
+     [
+      {
+       "kg": "18",
+       "r": "12"
+      },
+      {
+       "kg": "20",
+       "r": "12"
+      },
+      {
+       "kg": "20",
+       "r": "10"
+      },
+      {
+       "kg": "20",
+       "r": "10"
+      }
+     ]
+    ],
+    "5": [
+     [
+      {
+       "kg": "29,3",
+       "r": "15"
+      },
+      {
+       "kg": "29,3",
+       "r": "15"
+      },
+      {
+       "kg": "29,3",
+       "r": "15"
+      }
+     ]
+    ]
+   },
+   "exNotes": {
+    "1": "Poulie, comparable au 23/11.",
+    "2": "Machine, par bras.",
+    "3": "À la poulie.",
+    "4": "Curl marteau à la corde puis extension poulie haute, en charges montantes.",
+    "5": "Face pull corde."
+   },
+   "notes": "",
+   "cr": {
+    "avis": "Bonne séance : petits progrès partout sauf aux élévations.",
+    "progression": "Couché 26 kg à 12/10/10/12 (contre 10/12/10/10), tirage 54,3 kg à 12/10/10/9 (contre 11/10/8/8), incliné 25 kg à 12/12/10 (contre 12/10/10), curl 20 kg à 12 sur 3 séries, face pull 29,3 kg à 15 partout (contre 15/15/12).",
+    "plus": "Tirage qui tient mieux sur la fin, face pull complet, curl solide à 20 kg.",
+    "moins": "Élévations en léger recul (15/12/12/12 contre 15 partout) : rester à 4,5 kg. Tirage : encore une série sous 10, garder 54,3 kg."
    }
   }
  ]

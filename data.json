@@ -2656,15 +2656,15 @@
        "r": "12"
       },
       {
-       "kg": "20",
+       "kg": "20,3",
        "r": "12"
       },
       {
-       "kg": "20",
+       "kg": "20,3",
        "r": "12"
       },
       {
-       "kg": "20",
+       "kg": "20,3",
        "r": "12"
       }
      ],
@@ -2674,15 +2674,15 @@
        "r": "12"
       },
       {
-       "kg": "20",
+       "kg": "20,3",
        "r": "12"
       },
       {
-       "kg": "20",
+       "kg": "20,3",
        "r": "10"
       },
       {
-       "kg": "20",
+       "kg": "20,3",
        "r": "10"
       }
      ]
@@ -2714,8 +2714,8 @@
    "notes": "",
    "cr": {
     "avis": "Bonne séance : petits progrès partout sauf aux élévations.",
-    "progression": "Couché 26 kg à 12/10/10/12 (contre 10/12/10/10), tirage 54,3 kg à 12/10/10/9 (contre 11/10/8/8), incliné 25 kg à 12/12/10 (contre 12/10/10), curl 20 kg à 12 sur 3 séries, face pull 29,3 kg à 15 partout (contre 15/15/12).",
-    "plus": "Tirage qui tient mieux sur la fin, face pull complet, curl solide à 20 kg.",
+    "progression": "Couché 26 kg à 12/10/10/12 (contre 10/12/10/10), tirage 54,3 kg à 12/10/10/9 (contre 11/10/8/8), incliné 25 kg à 12/12/10 (contre 12/10/10), curl 20,3 kg à 12 sur 3 séries, face pull 29,3 kg à 15 partout (contre 15/15/12).",
+    "plus": "Tirage qui tient mieux sur la fin, face pull complet, curl solide à 20,3 kg.",
     "moins": "Élévations en léger recul (15/12/12/12 contre 15 partout) : rester à 4,5 kg. Tirage : encore une série sous 10, garder 54,3 kg."
    }
   }

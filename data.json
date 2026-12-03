@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 38,
+ "seq": 39,
  "cap": {
   "reprise": true,
   "depuis": "2026-11-18"
@@ -2717,6 +2717,143 @@
     "progression": "Couché 26 kg à 12/10/10/12 (contre 10/12/10/10), tirage 54,3 kg à 12/10/10/9 (contre 11/10/8/8), incliné 25 kg à 12/12/10 (contre 12/10/10), curl 20,3 kg à 12 sur 3 séries, face pull 29,3 kg à 15 partout (contre 15/15/12).",
     "plus": "Tirage qui tient mieux sur la fin, face pull complet, curl solide à 20,3 kg.",
     "moins": "Élévations en léger recul (15/12/12/12 contre 15 partout) : rester à 4,5 kg. Tirage : encore une série sous 10, garder 54,3 kg."
+   }
+  },
+  {
+   "id": "s39",
+   "sport": "muscu",
+   "status": "fait",
+   "date": "2026-12-03",
+   "title": "Upper 2",
+   "prog": "U2",
+   "sets": {
+    "0": [
+     [
+      {
+       "kg": "61",
+       "r": "12"
+      },
+      {
+       "kg": "61",
+       "r": "10"
+      },
+      {
+       "kg": "61",
+       "r": "10"
+      },
+      {
+       "kg": "61",
+       "r": "10"
+      }
+     ]
+    ],
+    "1": [
+     [
+      {
+       "kg": "36",
+       "r": "12"
+      },
+      {
+       "kg": "41",
+       "r": "10"
+      },
+      {
+       "kg": "41",
+       "r": "10"
+      },
+      {
+       "kg": "41",
+       "r": "10"
+      }
+     ]
+    ],
+    "2": [
+     [
+      {
+       "kg": "45",
+       "r": "12"
+      },
+      {
+       "kg": "45",
+       "r": "12"
+      },
+      {
+       "kg": "45",
+       "r": "12"
+      }
+     ]
+    ],
+    "3": [
+     [
+      {
+       "kg": "6,8",
+       "r": "15"
+      },
+      {
+       "kg": "6,8",
+       "r": "12"
+      },
+      {
+       "kg": "6,8",
+       "r": "12"
+      },
+      {
+       "kg": "6,8",
+       "r": "12"
+      }
+     ]
+    ],
+    "4": [
+     [
+      {
+       "kg": "23",
+       "r": "15"
+      },
+      {
+       "kg": "27",
+       "r": "12"
+      },
+      {
+       "kg": "27",
+       "r": "12"
+      },
+      {
+       "kg": "27",
+       "r": "10"
+      }
+     ],
+     [
+      {
+       "kg": "24",
+       "r": "12"
+      },
+      {
+       "kg": "24",
+       "r": "10"
+      },
+      {
+       "kg": "24",
+       "r": "9"
+      },
+      {
+       "kg": "24",
+       "r": "8"
+      }
+     ]
+    ]
+   },
+   "exNotes": {
+    "1": "Machine : 36 kg ×12 puis 41 kg ×10 ×3 (1re fois à 41).",
+    "2": "Machine, comparable au 26/11.",
+    "3": "Poulie vis-à-vis, par bras.",
+    "4": "Curl PUPITRE MACHINE (nouvel exo, remplace le curl poulie ce jour, non comparable) 23 kg puis 27 kg ; extension triceps 24 kg."
+   },
+   "notes": "Upper 2 du 03/12. Curl pupitre machine pour changer.",
+   "cr": {
+    "avis": "Bonne séance, progrès sur les tirages et les écartés, mais attention au militaire.",
+    "progression": "Tirage vertical 61 kg à 12/10/10/10 (contre 10/10/10/8), tirage poitrine 45 kg à 12 sur 3 séries (contre 10/10/12), vis-à-vis 6,8 kg à 15/12/12/12 (contre 12 partout). Militaire passé de 36 à 41 kg (10 ×3).",
+    "plus": "Les deux tirages montent, vis-à-vis à 15 sur la 1re série.",
+    "moins": "Militaire à 41 kg alors que 36 kg était le plafond fixé pour l'épaule gauche : à surveiller, revenir à 36 si la moindre gêne. Triceps en léger recul (12/10/9/8 contre 12/10/10/10) : rester à 24 kg."
    }
   }
  ]

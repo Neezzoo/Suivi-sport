@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 39,
+ "seq": 40,
  "cap": {
   "reprise": true,
   "depuis": "2026-11-18"
@@ -2855,6 +2855,36 @@
     "plus": "Les deux tirages montent, vis-à-vis à 15 sur la 1re série.",
     "moins": "Militaire à 41 kg alors que 36 kg était le plafond fixé pour l'épaule gauche : à surveiller, revenir à 36 si la moindre gêne. Triceps en léger recul (12/10/9/8 contre 12/10/10/10) : rester à 24 kg."
    }
+  },
+  {
+   "id": "s40",
+   "sport": "cap",
+   "status": "fait",
+   "date": "2026-12-03",
+   "title": "CAP tapis kiné · 2 min course / 1 min marche",
+   "duree": "15:15",
+   "distance": "2,0",
+   "allure": "6:00",
+   "notes": "Course sur tapis encadrée par le kiné. Cycles 2 min course à 10 km/h (6:00/km) / 1 min marche à 4 km/h ; les 2 derniers cycles en 2 min course / 1 min 30 marche à cause d'un point de côté. 5 portions courues (~10 min, ~1,67 km) dans les relevés.\nAllure notée = allure des portions courues. Allure moyenne globale Garmin, marche comprise : 7:38/km (~2,0 km).\nGarmin : FC moyenne 157 bpm, FC max 173 bpm, 52 % du temps en zone 4 (159-178), TE 2,8 aérobie / 0,2 anaérobie, cadence moyenne 127 pas/min, puissance moyenne 196 W.",
+   "fc": "157",
+   "fcmax": "173",
+   "garmin": true,
+   "tours": [
+    {
+     "label": "Course (5 × 2 min)",
+     "dist": "1,67 km",
+     "temps": "10:00",
+     "allure": "6:00",
+     "vitesse": "10,0"
+    },
+    {
+     "label": "Marche (3 × 1 min + 2 × 1 min 30)",
+     "dist": "0,35 km",
+     "temps": "5:15",
+     "allure": "15:00",
+     "vitesse": "4,0"
+    }
+   ]
   }
  ]
 }

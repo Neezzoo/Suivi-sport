@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 40,
+ "seq": 41,
  "cap": {
   "reprise": true,
   "depuis": "2026-11-18"
@@ -2885,6 +2885,161 @@
      "vitesse": "4,0"
     }
    ]
+  },
+  {
+   "id": "s41",
+   "sport": "muscu",
+   "status": "fait",
+   "date": "2026-12-07",
+   "title": "Upper 1",
+   "prog": "U1",
+   "sets": {
+    "0": [
+     [
+      {
+       "kg": "26",
+       "r": "12"
+      },
+      {
+       "kg": "26",
+       "r": "12"
+      },
+      {
+       "kg": "28",
+       "r": "10"
+      },
+      {
+       "kg": "28",
+       "r": "8"
+      }
+     ]
+    ],
+    "1": [
+     [
+      {
+       "kg": "54,3",
+       "r": "12"
+      },
+      {
+       "kg": "54,3",
+       "r": "10"
+      },
+      {
+       "kg": "54,3",
+       "r": "10"
+      },
+      {
+       "kg": "54,3",
+       "r": "8"
+      }
+     ]
+    ],
+    "2": [
+     [
+      {
+       "kg": "25",
+       "r": "12"
+      },
+      {
+       "kg": "25",
+       "r": "10"
+      },
+      {
+       "kg": "25",
+       "r": "11"
+      }
+     ]
+    ],
+    "3": [
+     [
+      {
+       "kg": "6,8",
+       "r": "10"
+      },
+      {
+       "kg": "6,8",
+       "r": "10"
+      },
+      {
+       "kg": "6,8",
+       "r": "10"
+      },
+      {
+       "kg": "6,8",
+       "r": "10"
+      }
+     ]
+    ],
+    "4": [
+     [
+      {
+       "kg": "20,3",
+       "r": "10"
+      },
+      {
+       "kg": "20,3",
+       "r": "8"
+      },
+      {
+       "kg": "20,3",
+       "r": "8"
+      },
+      {
+       "kg": "20,3",
+       "r": "10"
+      }
+     ],
+     [
+      {
+       "kg": "20,3",
+       "r": "12"
+      },
+      {
+       "kg": "20,3",
+       "r": "12"
+      },
+      {
+       "kg": "20,3",
+       "r": "12"
+      },
+      {
+       "kg": "20,3",
+       "r": "12"
+      }
+     ]
+    ],
+    "5": [
+     [
+      {
+       "kg": "29,3",
+       "r": "15"
+      },
+      {
+       "kg": "29,3",
+       "r": "15"
+      },
+      {
+       "kg": "29,3",
+       "r": "15"
+      }
+     ]
+    ]
+   },
+   "exNotes": {
+    "0": "Haltères : 2 séries à 26 kg puis 2 à 28 kg (1re fois).",
+    "1": "Poulie, comparable au 01/12.",
+    "2": "Machine, par bras.",
+    "3": "À la poulie : chaque série 6,8 kg ×10 puis dégressif à 4,5 kg jusqu'au max (reps non notées).",
+    "4": "Curl puis extension poulie, 20,3 kg partout.",
+    "5": "Face pull corde."
+   },
+   "notes": "",
+   "cr": {
+    "avis": "Séance de montée en charge : 28 kg au couché et 6,8 kg aux élévations pour la première fois.",
+    "progression": "Couché 26 kg ×12 ×2 puis 28 kg ×10/8 (contre 26 kg à 12/10/10/12), extension 20,3 kg ×12 sur les 4 séries (contre 18 puis 20,3 à 12/10/10), face pull 29,3 kg ×15 ×3 stable.",
+    "plus": "Passage à 28 kg au couché, extension triceps à 12 partout à 20,3 kg, élévations enfin au-dessus de 4,5 kg.",
+    "moins": "Curl à 20,3 kg en recul (10/8/8/10 contre 12/12/12) : à garder, pas à monter. Tirage 54,3 kg encore à 8 sur la dernière série, incliné 25 kg à 12/10/11 (contre 12/12/10) : stables."
+   }
   }
  ]
 }

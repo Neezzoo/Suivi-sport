@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 41,
+ "seq": 42,
  "cap": {
   "reprise": true,
   "depuis": "2026-11-18"
@@ -77,10 +77,10 @@
      "1 min"
     ],
     [
-     "Super-set curl poulie basse barre EZ / extension corde",
+     "Curl pupitre machine / extension corde (enchaînés, plus en superset)",
      "3",
      "12-15",
-     "1 min après le duo"
+     "1 min"
     ],
     [
      "Oiseau machine (reverse pec deck)",
@@ -3039,6 +3039,143 @@
     "progression": "Couché 26 kg ×12 ×2 puis 28 kg ×10/8 (contre 26 kg à 12/10/10/12), extension 20,3 kg ×12 sur les 4 séries (contre 18 puis 20,3 à 12/10/10), face pull 29,3 kg ×15 ×3 stable.",
     "plus": "Passage à 28 kg au couché, extension triceps à 12 partout à 20,3 kg, élévations passées à 6,8 kg ×10 avec dégressive à 4,5 kg ×5.",
     "moins": "Curl à 20,3 kg en recul (10/8/8/10 contre 12/12/12) : à garder, pas à monter. Tirage 54,3 kg encore à 8 sur la dernière série, incliné 25 kg à 12/10/11 (contre 12/12/10) : stables."
+   }
+  },
+  {
+   "id": "s42",
+   "sport": "muscu",
+   "status": "fait",
+   "date": "2026-12-12",
+   "title": "Upper 2",
+   "prog": "U2",
+   "sets": {
+    "0": [
+     [
+      {
+       "kg": "61",
+       "r": "10"
+      },
+      {
+       "kg": "61",
+       "r": "10"
+      },
+      {
+       "kg": "61",
+       "r": "10"
+      },
+      {
+       "kg": "61",
+       "r": "8"
+      }
+     ]
+    ],
+    "1": [
+     [
+      {
+       "kg": "41",
+       "r": "12"
+      },
+      {
+       "kg": "41",
+       "r": "10"
+      },
+      {
+       "kg": "41",
+       "r": "10"
+      },
+      {
+       "kg": "41",
+       "r": "10"
+      }
+     ]
+    ],
+    "2": [
+     [
+      {
+       "kg": "45",
+       "r": "12"
+      },
+      {
+       "kg": "45",
+       "r": "12"
+      },
+      {
+       "kg": "45",
+       "r": "10"
+      },
+      {
+       "kg": "45",
+       "r": "10"
+      }
+     ]
+    ],
+    "3": [
+     [
+      {
+       "kg": "6,8",
+       "r": "14"
+      },
+      {
+       "kg": "6,8",
+       "r": "12"
+      },
+      {
+       "kg": "6,8",
+       "r": "12"
+      },
+      {
+       "kg": "6,8",
+       "r": "12"
+      }
+     ]
+    ],
+    "4": [
+     [
+      {
+       "kg": "27",
+       "r": "14"
+      },
+      {
+       "kg": "27",
+       "r": "9"
+      },
+      {
+       "kg": "27",
+       "r": "10"
+      },
+      {
+       "kg": "27",
+       "r": "8"
+      }
+     ],
+     [
+      {
+       "kg": "24",
+       "r": "10"
+      },
+      {
+       "kg": "24",
+       "r": "11"
+      },
+      {
+       "kg": "24",
+       "r": "11"
+      }
+     ]
+    ]
+   },
+   "exNotes": {
+    "1": "Machine, 41 kg sur les 4 séries.",
+    "2": "Machine, 4 séries (3 le 03/12).",
+    "3": "Poulie vis-à-vis, par bras.",
+    "4": "Curl pupitre machine 27 kg (remplace définitivement le curl poulie, plus en superset) ; extension triceps 24 kg, 3 séries. Blocage soudain vers la 8e rep au curl pupitre, quel que soit le poids."
+   },
+   "notes": "Upper 2 du 12/12, en sortie de rhinopharyngite.",
+   "cr": {
+    "avis": "Séance correcte pour une sortie de rhinopharyngite : globalement au niveau du 03/12.",
+    "progression": "Tirage vertical 61 kg à 10/10/10/8 (contre 12/10/10/10), militaire 41 kg à 12/10/10/10 (contre 36 ×12 puis 41 ×10 ×3), tirage poitrine 45 kg à 12/12/10/10 sur 4 séries (contre 12 ×3), vis-à-vis 6,8 kg à 14/12/12/12 (contre 15/12/12/12), triceps 24 kg à 10/11/11 (contre 12/10/9/8), curl pupitre 27 kg à 14/9/10/8 (contre 12/12/10).",
+    "plus": "Militaire et tirage poitrine en hausse malgré la maladie.",
+    "moins": "Tirage vertical et curl en léger recul, sans doute la rhinopharyngite. Militaire à 41 kg : au-dessus du plafond épaule, ne pas monter plus. Curl : 1re série à 14 trop poussée, elle plombe les suivantes."
    }
   }
  ]

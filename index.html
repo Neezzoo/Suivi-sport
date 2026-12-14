@@ -345,7 +345,7 @@ function sumHTML(name,sets){
 }
 /* Exercices : clé de stockage stable (e[4].k), anciens exos gardés pour l'historique (e[4].old),
    reprise de la dernière fois depuis l'ancien format (e[4].from = ["clé.partie", ...]) */
-function exList(P){return P.ex.map(function(e,i){var o=e[4]||{};return {e:e,k:String(o.k!=null?o.k:i),old:!!o.old,from:o.from};});}
+function exList(P){return P.ex.concat(P.old||[]).map(function(e,i){var o=e[4]||{};return {e:e,k:String(o.k!=null?o.k:i),old:!!o.old,from:o.from};});}
 function activeEx(P){return exList(P).filter(function(x){return !x.old;});}
 function nSeries(P){return activeEx(P).reduce(function(a,x){return a+(parseInt(x.e[1],10)||0)*parts(x.e[0]).length;},0);}
 function lastFor(x,last){
@@ -636,7 +636,7 @@ function dialog(){
   if(k==='muscu'){
     var P=S.program[s.prog||'U1'],last=lastSets(s.prog||'U1',s.id),sets=s.sets||{},exn=s.exNotes||{};
     h+='<div class="hint">Note le poids et les reps de chaque série. En gris : ce que tu as fait la dernière fois. Laisse vide ce que tu n\'as pas fait.</div><div class="exs">';
-    exList(P).filter(function(x){return !x.old||hasData(sets[x.k])||exn[x.k];}).forEach(function(x){
+    exList(P).filter(function(x){if(x.old)return hasData(sets[x.k])||exn[x.k];if(x.from&&!hasData(sets[x.k])&&x.from.some(function(f){return hasData(sets[String(f).split('.')[0]]);}))return false;return true;}).forEach(function(x){
       var e=x.e,i=x.k,lf=lastFor(x,last),n=Math.max(parseInt(e[1],10)||3,(sets[i]||[]).reduce(function(a,pt){return Math.max(a,(pt||[]).length);},0)),ps=parts(e[0]);
       h+='<div class="ex"><h4>'+esc(e[0])+' <small>· '+esc(e[1])+' × '+esc(e[2])+'</small></h4>';
       ps.forEach(function(pn,p){

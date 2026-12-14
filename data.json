@@ -23,28 +23,48 @@
      "2 min"
     ],
     [
-     "Développé incliné (machine guidée ou haltères)",
+     "Développé incliné machine",
      "3",
      "10-12",
      "2 min"
     ],
     [
-     "Élévations latérales haltères",
-     "4",
-     "15",
+     "Élévations latérales poulie, en dégressif",
+     "3",
+     "10-12 + 5 (dégressif)",
      "1 min"
+    ],
+    [
+     "Super-set extension derrière la tête / curl marteau",
+     "4",
+     "12-15",
+     "1 min après le duo",
+     {
+      "k": 6,
+      "from": [
+       "4.1",
+       "4.0"
+      ]
+     }
+    ],
+    [
+     "Face pull corde",
+     "3",
+     "15",
+     "1 min",
+     {
+      "k": 5
+     }
     ],
     [
      "Super-set curl marteau / extension poulie haute",
      "3",
      "12-15",
-     "1 min après le duo"
-    ],
-    [
-     "Face pull corde",
-     "2",
-     "15-20",
-     "1 min"
+     "1 min après le duo",
+     {
+      "k": 4,
+      "old": 1
+     }
     ]
    ]
   },
@@ -59,34 +79,66 @@
      "2 min"
     ],
     [
-     "Développé militaire machine, prise neutre",
+     "Développé militaire machine, prise neutre (plafond 41 kg : monte les reps)",
      "4",
      "10-12",
      "2 min"
     ],
     [
      "Tirage poitrine machine, buste en appui",
-     "3",
+     "4",
      "10-12",
      "2 min"
     ],
     [
-     "Écartés pec deck ou poulie vis-à-vis",
-     "3",
+     "Écartés poulie vis-à-vis",
+     "4",
      "12-15",
      "1 min"
     ],
     [
-     "Curl pupitre machine / extension corde (enchaînés, plus en superset)",
-     "3",
-     "12-15",
-     "1 min"
+     "Extension triceps poulie haute",
+     "4",
+     "10-12",
+     "1 min",
+     {
+      "k": 6,
+      "from": [
+       "4.1"
+      ]
+     }
     ],
     [
-     "Oiseau machine (reverse pec deck)",
+     "Curl pupitre machine",
+     "4",
+     "12-15",
+     "1 min",
+     {
+      "k": 7,
+      "from": [
+       "4.0"
+      ]
+     }
+    ],
+    [
+     "Super-set curl / extension triceps (ancien format)",
+     "3",
+     "12-15",
+     "1 min",
+     {
+      "k": 4,
+      "old": 1
+     }
+    ],
+    [
+     "Oiseau machine / face pull (ancien)",
      "2",
      "15-20",
-     "1 min"
+     "1 min",
+     {
+      "k": 5,
+      "old": 1
+     }
     ]
    ]
   },

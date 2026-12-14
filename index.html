@@ -343,6 +343,17 @@ function sumHTML(name,sets){
   var ps=parts(name);
   return ps.map(function(pn,p){var t=sumPart(sets[p]);return t?(ps.length>1?'<span class="part">'+esc(pn.split(' ')[0])+'</span> ':'')+esc(t):'';}).filter(Boolean).join('<br>');
 }
+/* Exercices : clé de stockage stable (e[4].k), anciens exos gardés pour l'historique (e[4].old),
+   reprise de la dernière fois depuis l'ancien format (e[4].from = ["clé.partie", ...]) */
+function exList(P){return P.ex.map(function(e,i){var o=e[4]||{};return {e:e,k:String(o.k!=null?o.k:i),old:!!o.old,from:o.from};});}
+function activeEx(P){return exList(P).filter(function(x){return !x.old;});}
+function nSeries(P){return activeEx(P).reduce(function(a,x){return a+(parseInt(x.e[1],10)||0)*parts(x.e[0]).length;},0);}
+function lastFor(x,last){
+  if(last[x.k])return last[x.k];
+  if(!x.from)return null;
+  var d=null,sets=x.from.map(function(f){var q=String(f).split('.'),l=last[q[0]];if(!l)return [];if(!d)d=l.date;return (l.sets||[])[+q[1]||0]||[];});
+  return d?{sets:sets,date:d}:null;
+}
 function lastSets(prog,exclude){
   var done=S.sessions.filter(function(s){return s.sport==='muscu'&&s.prog===prog&&s.status==='fait'&&s.sets&&s.id!==exclude;})
     .sort(function(a,b){return (b.date||'')>(a.date||'')?1:-1;});
@@ -503,9 +514,9 @@ function programBlock(){
   h+='<div class="prog-grid">';
   ['U1','U2'].forEach(function(p){
     var P=S.program[p],last=lastSets(p);
-    h+='<div class="prog-col"><div class="prog-head"><h3>'+esc(P.name)+'</h3><span class="hint">'+esc(P.focus)+'</span></div><div class="tw"><table><thead><tr><th>Exercice</th><th>Séries</th><th>Reps</th><th>Repos</th><th>Dernière fois</th></tr></thead><tbody>';
-    P.ex.forEach(function(e,i){
-      var l=last[i];
+    h+='<div class="prog-col"><div class="prog-head"><h3>'+esc(P.name)+'</h3><span class="hint">'+esc(P.focus)+' · <b>'+nSeries(P)+' séries</b></span></div><div class="tw"><table><thead><tr><th>Exercice</th><th>Séries</th><th>Reps</th><th>Repos</th><th>Dernière fois</th></tr></thead><tbody>';
+    activeEx(P).forEach(function(x){
+      var e=x.e,l=lastFor(x,last);
       h+='<tr><td>'+esc(e[0])+'</td><td class="c" data-l="Séries">'+esc(e[1])+'</td><td class="c" data-l="Reps">'+esc(e[2])+'</td><td class="c" data-l="Repos">'+esc(e[3])+'</td><td class="last num" data-l="'+(typeof s==='object'&&s&&s.status==='fait'?'Ce jour-là':'Dernière fois')+'">'+(l?sumHTML(e[0],l.sets)+(l.date?'<div class="hint">'+fmtD(l.date)+'</div>':''):'<span class="hint">à noter</span>')+'</td></tr>';
     });
     h+='</tbody></table></div></div>';
@@ -530,9 +541,9 @@ function card(s,c){
   var m=FIELDS[k].concat(GF[k].filter(function(f){return f[0]!=='te'&&f[0]!=='tean'&&f[0]!=='calories'&&f[0]!=='bassin';})).filter(function(f){return s[f[0]];}).map(function(f){return '<span>'+f[1]+' <b class="num">'+esc(s[f[0]])+'</b>'+(f[2]?' '+f[2]:'')+'</span>';}).join('');
   var ch='';
   if(k==='muscu'&&s.prog&&S.program[s.prog]&&(s.sets||s.exNotes)){
-    var ex=S.program[s.prog].ex,rows='',sets=s.sets||{},exn=s.exNotes||{};
-    ex.forEach(function(e,i){
-      var t=hasData(sets[i])?sumHTML(e[0],sets[i]):'';
+    var rows='',sets=s.sets||{},exn=s.exNotes||{};
+    exList(S.program[s.prog]).forEach(function(x){
+      var e=x.e,i=x.k,t=hasData(sets[i])?sumHTML(e[0],sets[i]):'';
       if(t||exn[i])rows+='<span>'+esc(e[0])+(exn[i]?'<br><i>'+esc(exn[i])+'</i>':'')+'</span><b class="num">'+t+'</b>';
     });
     if(rows) ch='<div class="charges">'+rows+'</div>';
@@ -556,9 +567,11 @@ function detailView(){
   if(k==='muscu'&&s.prog&&S.program[s.prog]){
     var P=S.program[s.prog],last=lastSets(s.prog,s.id),sets=s.sets||{},exn=s.exNotes||{};
     if(S.program.warmup) h+='<div class="dsec">'+md(S.program.warmup)+'</div>';
-    h+='<div class="dsec"><div class="cons"><h4>'+esc(P.name)+' · '+esc(P.focus)+'</h4></div><div class="tw"><table><thead><tr><th>Exercice</th><th>Séries</th><th>Reps</th><th>Repos</th><th>'+(s.status==='fait'?'Fait ce jour-là':'Dernière fois')+'</th></tr></thead><tbody>';
-    P.ex.forEach(function(e,i){
-      var src=s.status==='fait'?(hasData(sets[i])?{sets:sets[i]}:null):last[i];
+    var xs=activeEx(P);
+    if(s.status==='fait'){var xd=exList(P).filter(function(x){return hasData(sets[x.k])||exn[x.k];});if(xd.length)xs=xd;}
+    h+='<div class="dsec"><div class="cons"><h4>'+esc(P.name)+' · '+esc(P.focus)+' · '+nSeries(P)+' séries</h4></div><div class="tw"><table><thead><tr><th>Exercice</th><th>Séries</th><th>Reps</th><th>Repos</th><th>'+(s.status==='fait'?'Fait ce jour-là':'Dernière fois')+'</th></tr></thead><tbody>';
+    xs.forEach(function(x){
+      var e=x.e,i=x.k,src=s.status==='fait'?(hasData(sets[i])?{sets:sets[i]}:null):lastFor(x,last);
       h+='<tr><td>'+esc(e[0])+(exn[i]?'<div class="hint">'+esc(exn[i])+'</div>':'')+'</td><td class="c" data-l="Séries">'+esc(e[1])+'</td><td class="c" data-l="Reps">'+esc(e[2])+'</td><td class="c" data-l="Repos">'+esc(e[3])+'</td><td class="last num" data-l="'+(typeof s==='object'&&s&&s.status==='fait'?'Ce jour-là':'Dernière fois')+'">'+(src?sumHTML(e[0],src.sets):'<span class="hint">–</span>')+'</td></tr>';
     });
     h+='</tbody></table></div></div>';
@@ -623,14 +636,14 @@ function dialog(){
   if(k==='muscu'){
     var P=S.program[s.prog||'U1'],last=lastSets(s.prog||'U1',s.id),sets=s.sets||{},exn=s.exNotes||{};
     h+='<div class="hint">Note le poids et les reps de chaque série. En gris : ce que tu as fait la dernière fois. Laisse vide ce que tu n\'as pas fait.</div><div class="exs">';
-    P.ex.forEach(function(e,i){
-      var n=parseInt(e[1],10)||3,ps=parts(e[0]);
+    exList(P).filter(function(x){return !x.old||hasData(sets[x.k])||exn[x.k];}).forEach(function(x){
+      var e=x.e,i=x.k,lf=lastFor(x,last),n=Math.max(parseInt(e[1],10)||3,(sets[i]||[]).reduce(function(a,pt){return Math.max(a,(pt||[]).length);},0)),ps=parts(e[0]);
       h+='<div class="ex"><h4>'+esc(e[0])+' <small>· '+esc(e[1])+' × '+esc(e[2])+'</small></h4>';
       ps.forEach(function(pn,p){
         if(ps.length>1)h+='<div class="part">'+esc(pn)+'</div>';
         h+='<div class="sets"><span></span><span class="h">Poids (kg)</span><span class="h">Reps</span>';
         for(var k2=0;k2<n;k2++){
-          var cur=((sets[i]||[])[p]||[])[k2]||{},prev=last[i]?(((last[i].sets||[])[p]||[])[k2]||{}):{},idb='f-s'+i+'-'+p+'-'+k2;
+          var cur=((sets[i]||[])[p]||[])[k2]||{},prev=lf?(((lf.sets||[])[p]||[])[k2]||{}):{},idb='f-s'+i+'-'+p+'-'+k2;
           h+='<span class="sn">S'+(k2+1)+'</span>'+
             '<input id="'+idb+'-kg" inputmode="decimal" aria-label="Série '+(k2+1)+' poids" data-set="'+i+'.'+p+'.'+k2+'.kg" value="'+esc(cur.kg)+'" placeholder="'+esc(prev.kg||'')+'">'+
             '<input id="'+idb+'-r" inputmode="numeric" aria-label="Série '+(k2+1)+' reps" data-set="'+i+'.'+p+'.'+k2+'.r" value="'+esc(cur.r)+'" placeholder="'+esc(prev.r||'')+'">';

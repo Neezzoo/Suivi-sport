@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 43,
+ "seq": 44,
  "cap": {
   "reprise": true,
   "depuis": "2026-11-18"
@@ -3378,6 +3378,31 @@
     "5": "Face pull corde, 31,5 kg."
    },
    "notes": "Upper 1 du 14/12, 1re séance du programme U1 mis à jour."
+  },
+  {
+   "id": "s44",
+   "sport": "velo",
+   "status": "fait",
+   "date": "2026-12-15",
+   "title": "Test EF résistance 8 · 41 km",
+   "duree": "1h30",
+   "distance": "41",
+   "vitesse": "27,3",
+   "resistance": "8",
+   "fc": "149",
+   "fcmax": "157",
+   "te": "3,6",
+   "tean": "0,4",
+   "calories": "965",
+   "rpe": "4",
+   "garmin": true,
+   "notes": "Vélo de salle, 1:30:00, résistance 8 du début à la fin. Distance au compteur du vélo (Garmin à 0 km). Garmin : Base (aérobie bas), ressenti Strong, effort perçu 4/10. Charge 113. Perte de sueur estimée 1,33 L. Ravito : barre protéinée + 2 carreaux de chocolat, Yanga caféinée (70 mg).",
+   "cr": {
+    "avis": "Test réussi : à résistance 8, tu roules sous 150 bpm. C'est exactement l'endurance fondamentale visée.",
+    "progression": "Par rapport au 25/11 (1h40, 157 bpm, Tempo, charge 177) : 8 bpm de moins et un max à 157 au lieu de 174. Au niveau du 21/10 (2 h, 148 bpm) : l'EF est retrouvée après l'entorse.",
+    "plus": "FC très stable autour de 150, max 157 seulement, anaérobie 0,4, effort perçu 4/10 et ressenti Strong.",
+    "moins": "Encore 1h30 seulement, et un ravito léger. Prochaine sortie : 1h45 à 2 h à résistance 8, avec un vrai ravito sucré (madeleines)."
+   }
   }
  ]
 }

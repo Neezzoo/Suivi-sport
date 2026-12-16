@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 44,
+ "seq": 45,
  "cap": {
   "reprise": true,
   "depuis": "2026-11-18"
@@ -3402,6 +3402,146 @@
     "progression": "Par rapport au 25/11 (1h40, 157 bpm, Tempo, charge 177) : 8 bpm de moins et un max à 157 au lieu de 174. Au niveau du 21/10 (2 h, 148 bpm) : l'EF est retrouvée après l'entorse.",
     "plus": "FC très stable autour de 150, max 157 seulement, anaérobie 0,4, effort perçu 4/10 et ressenti Strong.",
     "moins": "Encore 1h30 seulement, et un ravito léger. Prochaine sortie : 1h45 à 2 h à résistance 8, avec un vrai ravito sucré (madeleines)."
+   }
+  },
+  {
+   "id": "s45",
+   "sport": "muscu",
+   "status": "fait",
+   "date": "2026-12-16",
+   "title": "Upper 2",
+   "prog": "U2",
+   "sets": {
+    "0": [
+     [
+      {
+       "kg": "61",
+       "r": "12"
+      },
+      {
+       "kg": "61",
+       "r": "10"
+      },
+      {
+       "kg": "61",
+       "r": "10"
+      },
+      {
+       "kg": "61",
+       "r": "10"
+      }
+     ]
+    ],
+    "1": [
+     [
+      {
+       "kg": "41",
+       "r": "12"
+      },
+      {
+       "kg": "41",
+       "r": "12"
+      },
+      {
+       "kg": "41",
+       "r": "10"
+      },
+      {
+       "kg": "41",
+       "r": "8"
+      }
+     ]
+    ],
+    "2": [
+     [
+      {
+       "kg": "20",
+       "r": "12"
+      },
+      {
+       "kg": "20",
+       "r": "12"
+      },
+      {
+       "kg": "20",
+       "r": "10"
+      }
+     ]
+    ],
+    "3": [
+     [
+      {
+       "kg": "6,8",
+       "r": "15"
+      },
+      {
+       "kg": "6,8",
+       "r": "15"
+      },
+      {
+       "kg": "6,8",
+       "r": "10"
+      },
+      {
+       "kg": "6,8",
+       "r": "12"
+      }
+     ]
+    ],
+    "6": [
+     [
+      {
+       "kg": "24",
+       "r": "12"
+      },
+      {
+       "kg": "24",
+       "r": "10"
+      },
+      {
+       "kg": "24",
+       "r": "10"
+      },
+      {
+       "kg": "24",
+       "r": "10"
+      }
+     ]
+    ],
+    "7": [
+     [
+      {
+       "kg": "27",
+       "r": "12"
+      },
+      {
+       "kg": "27",
+       "r": "12"
+      },
+      {
+       "kg": "27",
+       "r": "12"
+      },
+      {
+       "kg": "27",
+       "r": "12"
+      }
+     ]
+    ]
+   },
+   "exNotes": {
+    "1": "Machine, 41 kg sur les 4 séries.",
+    "2": "Machine habituelle indisponible : machine à disques, même prise, 20 kg par côté, 3 séries (non comparable aux 45 kg de la machine).",
+    "3": "Poulie vis-à-vis, par bras.",
+    "6": "Poulie haute, 4 séries.",
+    "7": "Curl pupitre machine, 4 séries."
+   },
+   "notes": "Upper 2 du 16/12. Tirage poitrine fait sur machine à disques (machine indisponible).",
+   "cr": {
+    "avis": "Bonne séance : tu retrouves ton niveau d'avant la rhinopharyngite, et le curl pupitre est enfin régulier.",
+    "progression": "Tirage vertical 61 kg à 12/10/10/10 (contre 10/10/10/8 le 12/12), militaire 41 kg à 12/12/10/8 (contre 12/10/10/10, même total), vis-à-vis 6,8 kg à 15/15/10/12 (contre 14/12/12/12), extension triceps 24 kg à 12/10/10/10 sur 4 séries (contre 10/11/11 sur 3), curl pupitre 27 kg à 12/12/12/12 (contre 14/9/10/8). Tirage poitrine sur machine à disques (20 kg par côté) : pas comparable.",
+    "plus": "Curl pupitre 12 sur les 4 séries : plus de blocage à la 8e rep, la 1re série n'est plus poussée trop loin. Triceps sur 4 séries complètes. Tirage vertical revenu à 12/10/10/10.",
+    "moins": "Vis-à-vis : 3e série qui chute à 10 après deux séries à 15, départ trop fort. Militaire : dernière série à 8, rester à 41 kg (plafond épaule) et viser 10 partout. Prochaine fois : tirage vertical 61 kg jusqu'à 12 ×2, curl pupitre 27 kg en visant 13-15."
    }
   }
  ]

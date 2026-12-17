@@ -3544,5 +3544,84 @@
     "moins": "Vis-à-vis : 3e série qui chute à 10 après deux séries à 15, départ trop fort. Militaire : dernière série à 8, rester à 41 kg (plafond épaule) et viser 10 partout. Prochaine fois : tirage vertical 61 kg jusqu'à 12 ×2, curl pupitre 27 kg en visant 13-15."
    }
   }
- ]
+ ],
+ "sante": {
+  "rythme": "Un point chaque semaine, le lundi matin, avant la séance du jour (les valeurs Garmin sont des moyennes sur 7 jours).",
+  "intervalle": 7,
+  "prochain": "2026-12-21",
+  "vars": [
+   {
+    "k": "vfc",
+    "label": "VFC moyenne 7 j",
+    "unit": "ms",
+    "sens": "haut",
+    "aide": "Variabilité cardiaque nocturne. Plus haut = mieux récupéré. Comparer à ta ligne de base, pas aux autres."
+   },
+   {
+    "k": "prep",
+    "label": "Préparation à l'entraînement",
+    "unit": "/100",
+    "sens": "haut",
+    "aide": "Score Garmin du matin (sommeil, VFC, stress, charge récente)."
+   },
+   {
+    "k": "aigue",
+    "label": "Charge aiguë 7 j",
+    "unit": "",
+    "sens": "",
+    "aide": "Somme de la charge des 7 derniers jours. À lire avec le ratio."
+   },
+   {
+    "k": "chronique",
+    "label": "Charge chronique",
+    "unit": "",
+    "sens": "haut",
+    "aide": "Moyenne de fond sur ~4 semaines. Elle doit monter doucement : c'est ta forme de fond."
+   },
+   {
+    "k": "ratio",
+    "label": "Ratio aiguë / chronique",
+    "unit": "",
+    "sens": "",
+    "zone": [
+     0.8,
+     1.4
+    ],
+    "aide": "Zone utile 0,8-1,4. Au-delà de 1,4-1,5, risque de blessure ou de surmenage."
+   },
+   {
+    "k": "vo2",
+    "label": "VO2 max",
+    "unit": "ml/kg/min",
+    "sens": "haut",
+    "aide": "Calculée par Garmin seulement sur une course extérieure GPS d'au moins 10 min au-dessus de 70 % de la FC max (ou vélo avec capteur de puissance)."
+   }
+  ],
+  "points": [
+   {
+    "date": "2026-12-17",
+    "vfc": 88,
+    "vfc_base": "78-124",
+    "vfc_statut": "Équilibré (bas de la zone verte)",
+    "prep": 49,
+    "prep_statut": "Modérée, limite basse (sommeil et stress élevé récemment)",
+    "aigue": 315,
+    "aigue_statut": "Optimale",
+    "chronique": 251,
+    "ratio": 1.2,
+    "ratio_statut": "Optimal",
+    "vo2": null,
+    "vo2_statut": "Pas encore calculée",
+    "focus": "Déficit aérobie élevé : il manque du tempo / seuil. C'est voulu en phase de base (aérobie faible = endurance fondamentale, anaérobie = efforts courts au-dessus du seuil).",
+    "avis": "La charge est bien dosée (ratio 1,2, charge aiguë optimale). Par contre la récupération n'est pas complète : VFC à 88 ms, sous ta moyenne habituelle (~100) et dans le premier quart de ta ligne de base, et préparation à 49. Ça colle avec le manque de sommeil, le stress, la sortie de rhinopharyngite (12/12) et les 3 séances du 14 au 16/12. Rien d'inquiétant, mais c'est un signal à écouter, pas à ignorer.",
+    "conseils": [
+     "Le 17/12 : repos ou séance très facile.",
+     "Pas de caféine après 17h, viser 7h30-8h de sommeil à heure fixe.",
+     "Ne pas dépasser un ratio de 1,4-1,5.",
+     "Le déficit aérobie élevé n'est pas à corriger maintenant : bloc tempo plus tard, la base d'abord.",
+     "Garmin compte peu la muscu : la charge réelle est un peu plus haute que ce qu'il affiche."
+    ]
+   }
+  ]
+ }
 }

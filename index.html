@@ -14,7 +14,7 @@
   --bg:#eef2f5; --surface:#ffffff; --sunk:#e3e9ee; --line:#cfd8df;
   --ink:#13212c; --muted:#56656f; --accent:#0f4c6e; --on-accent:#ffffff;
   --nat:#1d6fb0; --velo:#b8650f; --muscu:#6a4c9c; --cap:#2a7f51;
-  --warn:#9a5b00; --warn-bg:#fff2d9; --ok:#2a7f51; --ok-bg:#e1f2e8; --sante:#b03a5b;
+  --warn:#9a5b00; --warn-bg:#fff2d9; --ok:#2a7f51; --ok-bg:#e1f2e8; --sante:#b03a5b; --kine:#0e7f86;
   --shadow:0 1px 2px rgba(19,33,44,.06),0 4px 14px rgba(19,33,44,.06);
   --f-display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
   --f-body:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -23,13 +23,13 @@
   --bg:#0f161c; --surface:#17212a; --sunk:#1e2a34; --line:#2c3a46;
   --ink:#e4ecf1; --muted:#97a6b1; --accent:#7cc0e6; --on-accent:#08202e;
   --nat:#5aa7e6; --velo:#e3974a; --muscu:#ab8fe0; --cap:#5fc28a;
-  --warn:#f1b65a; --warn-bg:#33270f; --ok:#5fc28a; --ok-bg:#15301f; --sante:#ec7f9c;
+  --warn:#f1b65a; --warn-bg:#33270f; --ok:#5fc28a; --ok-bg:#15301f; --sante:#ec7f9c; --kine:#4fc6cc;
   --shadow:0 1px 2px rgba(0,0,0,.3);color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#0f161c; --surface:#17212a; --sunk:#1e2a34; --line:#2c3a46;
   --ink:#e4ecf1; --muted:#97a6b1; --accent:#7cc0e6; --on-accent:#08202e;
   --nat:#5aa7e6; --velo:#e3974a; --muscu:#ab8fe0; --cap:#5fc28a;
-  --warn:#f1b65a; --warn-bg:#33270f; --ok:#5fc28a; --ok-bg:#15301f; --sante:#ec7f9c;
+  --warn:#f1b65a; --warn-bg:#33270f; --ok:#5fc28a; --ok-bg:#15301f; --sante:#ec7f9c; --kine:#4fc6cc;
   --shadow:0 1px 2px rgba(0,0,0,.3);color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.45}
@@ -117,7 +117,7 @@ button{cursor:pointer}
 .charges i{color:var(--muted)}
 
 /* Semaine */
-.week{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.week{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
 .wk{--c:var(--accent);background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:3px;min-width:0}
 .wk .n{font-family:var(--f-display);font-size:30px;font-weight:700;line-height:1}
 .wk .n small{font-size:16px;color:var(--muted);font-weight:600}
@@ -295,13 +295,15 @@ var SP = {
   nat:{label:'Natation',hash:'natation',c:'var(--nat)',target:1},
   velo:{label:'Vélo',hash:'velo',c:'var(--velo)',target:1},
   muscu:{label:'Musculation',hash:'muscu',c:'var(--muscu)',target:2},
-  cap:{label:'Course à pied',hash:'course',c:'var(--cap)',target:0}
+  cap:{label:'Course à pied',hash:'course',c:'var(--cap)',target:0},
+  kine:{label:'Kiné',hash:'kine',c:'var(--kine)',target:0}
 };
 var FIELDS = {
   nat:[['distance','Distance','m'],['allure','Allure','/100 m'],['duree','Durée',''],['fc','FC moyenne','bpm']],
   velo:[['distance','Distance','km'],['duree','Durée',''],['vitesse','Vitesse','km/h'],['resistance','Résistance',''],['fc','FC moyenne','bpm']],
   cap:[['distance','Distance','km'],['duree','Durée',''],['allure','Allure','/km'],['fc','FC moyenne','bpm']],
-  muscu:[['duree','Durée',''],['rpe','Ressenti','/10']]
+  muscu:[['duree','Durée',''],['rpe','Ressenti','/10']],
+  kine:[['duree','Durée',''],['zone','Zone travaillée','']]
 };
 /* Compte rendu du coach : avis, progression, point positif, point négatif */
 function crHTML(cr){
@@ -315,7 +317,8 @@ var GF = {
   nat:[['fcmax','FC max','bpm'],['swolf','SWOLF',''],['mvts','Mouvements','/25 m'],['bassin','Bassin','m'],['te','Effet aérobie','/5'],['tean','Effet anaérobie','/5'],['calories','Calories','kcal']],
   velo:[['cadence','Cadence','tr/min'],['fcmax','FC max','bpm'],['puissance','Puissance','W'],['te','Effet aérobie','/5'],['tean','Effet anaérobie','/5'],['calories','Calories','kcal']],
   cap:[['cadence','Cadence','pas/min'],['fcmax','FC max','bpm'],['denivele','Dénivelé','m D+'],['te','Effet aérobie','/5'],['tean','Effet anaérobie','/5'],['calories','Calories','kcal']],
-  muscu:[['fc','FC moyenne','bpm'],['fcmax','FC max','bpm'],['te','Effet aérobie','/5'],['tean','Effet anaérobie','/5'],['calories','Calories','kcal']]
+  muscu:[['fc','FC moyenne','bpm'],['fcmax','FC max','bpm'],['te','Effet aérobie','/5'],['tean','Effet anaérobie','/5'],['calories','Calories','kcal']],
+  kine:[['fc','FC moyenne','bpm'],['fcmax','FC max','bpm']]
 };
 var TL={label:'Bloc',dist:'Distance',temps:'Temps',allure:'Allure',vitesse:'Vitesse',fc:'FC moy.',fcmax:'FC max',swolf:'SWOLF',mvts:'Mvts/25 m',cadence:'Cadence',repos:'Repos'};
 var MOIS=['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
@@ -447,7 +450,7 @@ function historyBlock(ws){
 }
 /* Calendrier mensuel */
 var calM=null,calSel=null;
-function evShort(s){var t=s.title||'';if(s.sport==='muscu'){var u=t.match(/Upper\s*(\d)/i);return /hors/i.test(t)?'HS':u?'U'+u[1]:'Muscu';}return {nat:'Nat',velo:'Vélo',cap:'CAP'}[s.sport]||'';}
+function evShort(s){var t=s.title||'';if(s.sport==='muscu'){var u=t.match(/Upper\s*(\d)/i);return /hors/i.test(t)?'HS':u?'U'+u[1]:'Muscu';}return {nat:'Nat',velo:'Vélo',cap:'CAP',kine:'Kiné'}[s.sport]||'';}
 function calShift(n){var t=today();if(!calM)calM=new Date(t.getFullYear(),t.getMonth(),1);calM=new Date(calM.getFullYear(),calM.getMonth()+n,1);render();}
 var tx0=null,ty0=null;
 document.addEventListener('touchstart',function(e){if(e.target.closest('.cal')){tx0=e.touches[0].clientX;ty0=e.touches[0].clientY;}else tx0=null;},{passive:true});
@@ -458,21 +461,24 @@ function calPanel(){
   var start=weekStart(new Date(y,m,1)),end=new Date(last);end.setDate(end.getDate()+(6-dayIdx(last)));
   var MOISL=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
   var inM=S.sessions.filter(function(s){var d=pd(s.date);return d&&d.getFullYear()===y&&d.getMonth()===m;});
-  var st=['nat','velo','muscu','cap'].map(function(k){var n=inM.filter(function(s){return s.sport===k&&s.status==='fait';}).length;return n?'<span><b class="num">'+n+'</b> '+SP[k].label.toLowerCase()+'</span>':'';}).join('');
+  var st=Object.keys(SP).map(function(k){var n=inM.filter(function(s){return s.sport===k&&s.status==='fait';}).length;return n?'<span><b class="num">'+n+'</b> '+SP[k].label.toLowerCase()+'</span>':'';}).join('');
   var h='<section class="panel"><div class="cal-head"><button class="btn arr" data-act="cal-prev" aria-label="Mois précédent">‹</button><h2>'+MOISL[m]+' '+y+'</h2><button class="btn arr" data-act="cal-next" aria-label="Mois suivant">›</button></div>'+
     '<div class="cal-sub"><div class="mstats">'+(st||'<span>Aucune séance faite ce mois-ci</span>')+'</div>'+((y!==t.getFullYear()||m!==t.getMonth())?'<button class="btn" data-act="cal-today">Revenir à aujourd\'hui</button>':'')+'</div>'+
-    '<div class="legend">'+['nat','velo','muscu','cap'].map(function(k){return '<span style="--c:'+SP[k].c+'"><i></i>'+SP[k].label+'</span>';}).join('')+'<span>Contour seul : à faire</span></div>'+
+    '<div class="legend">'+Object.keys(SP).map(function(k){return '<span style="--c:'+SP[k].c+'"><i></i>'+SP[k].label+'</span>';}).join('')+'<span style="--c:var(--sante)"><i></i>Point santé</span>'+'<span>Contour seul : à faire</span></div>'+
     '<div class="cal">'+['Lun','Mar','Mer','Jeu','Ven','Sam','Dim'].map(function(x){return '<div class="dow">'+x+'</div>';}).join('');
+  var hp=healthDays();
   for(var d=new Date(start);d<=end;d.setDate(d.getDate()+1)){
     var k=iso(d),ev=S.sessions.filter(function(s){return s.date===k;});
     h+='<div class="day'+(d.getMonth()!==m?' out':'')+(k===iso(t)?' today':'')+(k===calSel?' sel':'')+'" data-act="cal-day" data-d="'+k+'"><span class="n">'+d.getDate()+'</span>'+
-      ev.map(function(s){return '<button class="ev '+s.status+'" data-open="'+s.id+'" style="--c:'+SP[s.sport].c+'" title="'+esc(s.title||'')+'"><span class="l">'+esc(s.title||SP[s.sport].label)+'</span><span class="s">'+evShort(s)+'</span></button>';}).join('')+'</div>';
+      ev.map(function(s){return '<button class="ev '+s.status+'" data-open="'+s.id+'" style="--c:'+SP[s.sport].c+'" title="'+esc(s.title||'')+'"><span class="l">'+esc(s.title||SP[s.sport].label)+'</span><span class="s">'+evShort(s)+'</span></button>';}).join('')+
+      (hp[k]?'<button class="ev '+hp[k]+'" data-tab="sante" style="--c:var(--sante)" title="Point performance et santé"><span class="l">Point santé</span><span class="s">Santé</span></button>':'')+'</div>';
   }
   h+='</div>';
   var sd=pd(calSel);
   if(sd&&sd.getFullYear()===y&&sd.getMonth()===m){
     var se=S.sessions.filter(function(s){return s.date===calSel;});
-    h+='<div class="group-title">'+JOURS[dayIdx(sd)]+' '+fmtD(calSel)+'</div><div class="dsel">'+(se.length?se.map(function(s){return '<span class="chip '+s.status+'" data-open="'+s.id+'" style="--c:'+SP[s.sport].c+'"><span class="d">'+SP[s.sport].label+'</span><span class="x">'+esc(s.title||'')+(s.status==='prevu'?' · à faire':'')+'</span></span>';}).join(''):'<span class="hint">Repos</span>')+'</div>';
+    h+='<div class="group-title">'+JOURS[dayIdx(sd)]+' '+fmtD(calSel)+'</div><div class="dsel">'+(se.length?se.map(function(s){return '<span class="chip '+s.status+'" data-open="'+s.id+'" style="--c:'+SP[s.sport].c+'"><span class="d">'+SP[s.sport].label+'</span><span class="x">'+esc(s.title||'')+(s.status==='prevu'?' · à faire':'')+'</span></span>';}).join(''):(hp[calSel]?'':'<span class="hint">Repos</span>'))+
+      (hp[calSel]?'<span class="chip '+hp[calSel]+'" data-tab="sante" style="--c:var(--sante)"><span class="d">Santé</span><span class="x">Point performance et santé'+(hp[calSel]==='prevu'?' · à faire':'')+'</span></span>':'')+'</div>';
   }
   h+='<p class="hint" style="margin:0">Flèches ou glisser pour changer de mois. Touche un jour pour voir ses séances, une séance pour ouvrir sa fiche.</p>';
   return h+'</section>';
@@ -500,6 +506,14 @@ function spark(vals,zone){
   return '<svg viewBox="0 0 '+W+' '+Hh+'" preserveAspectRatio="none" aria-hidden="true">'+z+'<polyline points="'+l+'"/><circle cx="'+x(e.i)+'" cy="'+y(e.v)+'" r="3"/></svg>';
 }
 function fnum(v){return typeof v==='number'?fr(v,2):esc(v);}
+/* Points santé pour le calendrier : faits (relevés) + points prévus (tous les « intervalle » jours à partir du prochain) */
+function healthDays(){
+  var H=S.sante||{},pts=(H.points||[]).slice().sort(function(a,b){return a.date<b.date?-1:1;}),r={};
+  pts.forEach(function(p){r[p.date]='fait';});
+  var nx=nextPoint(H,pts);
+  for(var i=0;nx&&i<53;i++){if(!r[iso(nx)])r[iso(nx)]='prevu';nx=new Date(nx);nx.setDate(nx.getDate()+(H.intervalle||7));}
+  return r;
+}
 function santePanel(){
   var H=S.sante||{vars:[],points:[]}, pts=(H.points||[]).slice().sort(function(a,b){return a.date<b.date?-1:1;});
   var t=today(), nx=nextPoint(H,pts);
@@ -547,12 +561,12 @@ function santePanel(){
 function weekPanel(c){
   var ws=weekStart(today()),we=new Date(ws);we.setDate(we.getDate()+6);
   var h='<section class="panel"><div class="phead"><h2>Semaine du '+ws.getDate()+' au '+fmtD(iso(we))+'</h2></div><div class="week">';
-  ['nat','velo','muscu','cap'].forEach(function(k){
+  Object.keys(SP).forEach(function(k){
     var inW=S.sessions.filter(function(s){var d=pd(s.date);return s.sport===k&&d&&d>=ws&&d<=we;});
     var done=inW.filter(function(s){return s.status==='fait';}).length;
     var plan=inW.length-done;
     var cal=S.sessions.filter(function(s){return s.sport===k&&s.status==='prevu'&&!s.date;}).length;
-    var sub = k==='cap' ? (S.cap.reprise?'reprise en cours':'en attente du kiné') :
+    var sub = k==='kine' ? (plan?plan+' prévue'+(plan>1?'s':''):'') : k==='cap' ? (S.cap.reprise?'reprise en cours':'en attente du kiné') :
       [plan?plan+' prévue'+(plan>1?'s':''):'',cal?cal+' à caler':(done>=SP[k].target?'objectif atteint':'')].filter(Boolean).join(' · ');
     h+='<div class="wk" style="--c:'+SP[k].c+'"><span class="l">'+SP[k].label+'</span><span class="n num">'+done+(SP[k].target?'<small> / '+SP[k].target+'</small>':'')+'</span><span class="s">'+esc(sub||'rien de prévu')+'</span></div>';
   });
@@ -591,8 +605,9 @@ function sportPanel(k,c){
       : '<div class="banner"><p>Course en pause jusqu\'au feu vert du kiné. Tu peux déjà noter des séances prévues ; la cible en course est de 9,3 km en ~49 min.</p><button class="btn" data-act="cap-on">Le kiné a donné son feu vert</button></div>';
   }
   if(k==='muscu') h+=programBlock();
+  if(k==='kine') h+='<p class="hint" style="margin:0">Séances chez le kiné (rééducation, cardio, course encadrée). Une course ou un vélo fait pendant la séance reste aussi dans son onglet.</p>';
   h+='<div class="group-title">À faire</div><div class="list">'+(plan.length?plan.map(function(s){return card(s,c);}).join(''):'<div class="empty">Rien de prévu. Ajoute ta prochaine séance avec le bouton ci-dessus.</div>')+'</div>';
-  h+=garminBlock(k,done);
+  if(k!=='kine') h+=garminBlock(k,done);
   h+='<div class="group-title">Faites</div><div class="list">'+(done.length?done.map(function(s){return card(s,c);}).join(''):'<div class="empty">Aucune séance faite pour l\'instant.</div>')+'</div>';
   return h+'</section>';
 }

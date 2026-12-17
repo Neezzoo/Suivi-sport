@@ -3543,6 +3543,34 @@
     "plus": "Curl pupitre 12 sur les 4 séries : plus de blocage à la 8e rep, la 1re série n'est plus poussée trop loin. Triceps sur 4 séries complètes. Tirage vertical revenu à 12/10/10/10.",
     "moins": "Vis-à-vis : 3e série qui chute à 10 après deux séries à 15, départ trop fort. Militaire : dernière série à 8, rester à 41 kg (plafond épaule) et viser 10 partout. Prochaine fois : tirage vertical 61 kg jusqu'à 12 ×2, curl pupitre 27 kg en visant 13-15."
    }
+  },
+  {
+   "id": "k1",
+   "sport": "kine",
+   "status": "fait",
+   "date": "2026-11-17",
+   "title": "Cardio kiné · reprise après entorse",
+   "duree": "50 min",
+   "zone": "Reprise après entorse",
+   "notes": "50 min de cardio chez le kiné, juste avant le vélo de reprise (voir onglet Vélo, 17/11)."
+  },
+  {
+   "id": "k2",
+   "sport": "kine",
+   "status": "fait",
+   "date": "2026-11-18",
+   "title": "Kiné · reprise course encadrée",
+   "zone": "Reprise après entorse",
+   "notes": "1re reprise de course encadrée par le kiné : 8 × (1 min course / 1 min marche). Détail dans l'onglet Course à pied (18/11)."
+  },
+  {
+   "id": "k3",
+   "sport": "kine",
+   "status": "fait",
+   "date": "2026-12-03",
+   "title": "Kiné · course sur tapis",
+   "zone": "Reprise après entorse",
+   "notes": "Course sur tapis encadrée par le kiné : cycles 2 min course / 1 min marche. Détail dans l'onglet Course à pied (03/12)."
   }
  ],
  "sante": {

@@ -3591,7 +3591,7 @@
  "sante": {
   "rythme": "Un point chaque semaine, le lundi matin, avant la séance du jour (les valeurs Garmin sont des moyennes sur 7 jours).",
   "intervalle": 7,
-  "prochain": "2026-12-21",
+  "prochain": "2026-12-28",
   "vars": [
    {
     "k": "vfc",
@@ -3663,6 +3663,29 @@
      "Ne pas dépasser un ratio de 1,4-1,5.",
      "Le déficit aérobie élevé n'est pas à corriger maintenant : bloc tempo plus tard, la base d'abord.",
      "Garmin compte peu la muscu : la charge réelle est un peu plus haute que ce qu'il affiche."
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "vfc": 76,
+    "vfc_base": "77-122",
+    "vfc_statut": "Déséquilibré (sous la ligne de base)",
+    "prep": 56,
+    "prep_statut": "Modérée (sommeil passable ces derniers jours, VFC déséquilibrée)",
+    "aigue": 261,
+    "aigue_statut": "Optimale",
+    "chronique": 240,
+    "ratio": 1.0,
+    "ratio_statut": "Optimal",
+    "vo2": null,
+    "vo2_statut": "Non calculée",
+    "focus": "Anaérobie 250, aérobie élevée 225, aérobie faible 513. La base aérobie (endurance fondamentale) est bonne, mais l'anaérobie est un peu haute pour une phase de base : trop de finishs appuyés et d'efforts au-dessus du seuil.",
+    "avis": "Récupération à surveiller : VFC à 76 ms, juste sous ta ligne de base (77-122) et en baisse depuis le 17/12 (88). Ça colle avec la sortie de rhinopharyngite et la semaine à 3 upper. La charge, elle, est stable et bien dosée (ratio 1,0). Préparation à 56, un peu mieux que le 17/12 (49), freinée par le sommeil.",
+    "conseils": [
+     "Le sommeil en priorité : pas de caféine après 17h, coucher à heure fixe.",
+     "Pas de 3e upper cette semaine.",
+     "Vélo en endurance stricte sous 145-150 bpm, sans finish appuyé.",
+     "Si la VFC reste sous 77 dans 2-3 jours, alléger la séance suivante."
     ]
    }
   ]

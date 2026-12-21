@@ -505,7 +505,7 @@ function spark(vals,zone){
   var e=pts[pts.length-1];
   return '<svg viewBox="0 0 '+W+' '+Hh+'" preserveAspectRatio="none" aria-hidden="true">'+z+'<polyline points="'+l+'"/><circle cx="'+x(e.i)+'" cy="'+y(e.v)+'" r="3"/></svg>';
 }
-function fnum(v){return typeof v==='number'?fr(v,2):esc(v);}
+function fnum(v,f){if(typeof v!=='number')return esc(v);if(f==='hm'){var m=Math.round(v);return Math.floor(m/60)+' h '+String(m%60).padStart(2,'0');}return fr(v,2);}
 /* Points santé pour le calendrier : faits (relevés) + points prévus (tous les « intervalle » jours à partir du prochain) */
 function healthDays(){
   var H=S.sante||{},pts=(H.points||[]).slice().sort(function(a,b){return a.date<b.date?-1:1;}),r={};
@@ -530,11 +530,11 @@ function santePanel(){
     var dl='';
     if(has&&prev&&typeof prev[v.k]==='number'){
       var d=val-prev[v.k], cls=!v.sens||!d?'':(d>0)===(v.sens==='haut')?'up':'down';
-      dl='<span class="dl '+cls+'">'+(d>0?'+':d<0?'−':'±')+fr(Math.abs(d),2)+' vs '+fmtD(prev.date)+'</span>';
+      dl='<span class="dl '+cls+'">'+(d>0?'+':d<0?'−':'±')+(v.fmt==='hm'?Math.round(Math.abs(d))+' min':fr(Math.abs(d),2))+' vs '+fmtD(prev.date)+'</span>';
     }
     var sub=[cur[v.k+'_base']?'base '+cur[v.k+'_base']:'',cur[v.k+'_statut']||''].filter(Boolean).join(' · ');
     h+='<div class="hv" title="'+esc(v.aide||'')+'"><span class="l">'+esc(v.label)+'</span>'+
-      (has?'<span class="n num">'+fnum(val)+(v.unit?' <small>'+esc(v.unit)+'</small>':'')+'</span>':'<span class="n na">'+esc(cur[v.k+'_statut']||'non relevé')+'</span>')+
+      (has?'<span class="n num">'+fnum(val,v.fmt)+(v.unit?' <small>'+esc(v.unit)+'</small>':'')+'</span>':'<span class="n na">'+esc(cur[v.k+'_statut']||'non relevé')+'</span>')+
       (has&&sub?'<span class="s">'+esc(sub)+'</span>':'')+dl+
       spark(pts.map(function(p){return typeof p[v.k]==='number'?p[v.k]:null;}),v.zone)+
       (v.aide?'<span class="s">'+esc(v.aide)+'</span>':'')+'</div>';
@@ -544,7 +544,7 @@ function santePanel(){
   /* Historique : une ligne par point */
   var vs=H.vars||[];
   h+='<div class="group-title">Évolution</div><div class="tw"><table><thead><tr><th>Date</th>'+vs.map(function(v){return '<th>'+esc(v.label)+'</th>';}).join('')+'</tr></thead><tbody>'+
-    pts.slice().reverse().map(function(p){return '<tr><td>'+fmtD(p.date)+' '+pd(p.date).getFullYear()+'</td>'+vs.map(function(v){var x=p[v.k];return '<td class="c num" data-l="'+esc(v.label)+'">'+(typeof x==='number'?fnum(x):'<span class="hint">'+esc(p[v.k+'_statut']||'–')+'</span>')+'</td>';}).join('')+'</tr>';}).join('')+
+    pts.slice().reverse().map(function(p){return '<tr><td>'+fmtD(p.date)+' '+pd(p.date).getFullYear()+'</td>'+vs.map(function(v){var x=p[v.k];return '<td class="c num" data-l="'+esc(v.label)+'">'+(typeof x==='number'?fnum(x,v.fmt):'<span class="hint">'+esc(p[v.k+'_statut']||'–')+'</span>')+'</td>';}).join('')+'</tr>';}).join('')+
     '</tbody></table></div>';
   /* Avis du coach, du plus récent au plus ancien */
   h+='<div class="group-title">Avis et conseils du coach</div>';

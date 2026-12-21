@@ -3622,6 +3622,29 @@
     "aide": "Moyenne de fond sur ~4 semaines. Elle doit monter doucement : c'est ta forme de fond."
    },
    {
+    "k": "sommeil",
+    "label": "Score de sommeil moyen 7 j",
+    "unit": "/100",
+    "sens": "haut",
+    "aide": "Moyenne Garmin des scores de sommeil sur 7 jours. 80+ = bon, 60-79 = passable, sous 60 = mauvais."
+   },
+   {
+    "k": "sommeil_duree",
+    "label": "Durée de sommeil moyenne 7 j",
+    "unit": "",
+    "sens": "haut",
+    "fmt": "hm",
+    "aide": "Durée moyenne par nuit sur 7 jours. À comparer à ton besoin de sommeil Garmin (variable suivante), pas à un repère général."
+   },
+   {
+    "k": "sommeil_besoin",
+    "label": "Besoin de sommeil moyen",
+    "unit": "",
+    "sens": "",
+    "fmt": "hm",
+    "aide": "Besoin moyen estimé par Garmin (âge, charge, récupération). Si la durée est en dessous, tu accumules une dette de sommeil."
+   },
+   {
     "k": "ratio",
     "label": "Ratio aiguë / chronique",
     "unit": "",
@@ -3680,13 +3703,19 @@
     "vo2": null,
     "vo2_statut": "Non calculée",
     "focus": "Anaérobie 250, aérobie élevée 225, aérobie faible 513. La base aérobie (endurance fondamentale) est bonne, mais l'anaérobie est un peu haute pour une phase de base : trop de finishs appuyés et d'efforts au-dessus du seuil.",
-    "avis": "Récupération à surveiller : VFC à 76 ms, juste sous ta ligne de base (77-122) et en baisse depuis le 17/12 (88). Ça colle avec la sortie de rhinopharyngite et la semaine à 3 upper. La charge, elle, est stable et bien dosée (ratio 1,0). Préparation à 56, un peu mieux que le 17/12 (49), freinée par le sommeil.",
+    "avis": "Récupération à surveiller : VFC à 76 ms, juste sous ta ligne de base (77-122) et en baisse depuis le 17/12 (88). Ça colle avec la sortie de rhinopharyngite et la semaine à 3 upper. La charge, elle, est stable et bien dosée (ratio 1,0). Préparation à 56, un peu mieux que le 17/12 (49), freinée par le sommeil. Côté sommeil : score moyen 77 (correct, pas optimal) et 7 h 14 par nuit pour un besoin de 8 h 16, soit environ 1 h de manque chaque nuit. C'est la durée ET la qualité du sommeil qui freinent ta récupération.",
     "conseils": [
-     "Le sommeil en priorité : pas de caféine après 17h, coucher à heure fixe.",
+     "Le sommeil en priorité : viser environ 1 h de plus par nuit (vers 8 h 15), pas de caféine après 17h, coucher à heure fixe.",
      "Pas de 3e upper cette semaine.",
      "Vélo en endurance stricte sous 145-150 bpm, sans finish appuyé.",
      "Si la VFC reste sous 77 dans 2-3 jours, alléger la séance suivante."
-    ]
+    ],
+    "sommeil": 77,
+    "sommeil_statut": "Correct mais pas optimal",
+    "sommeil_duree": 434,
+    "sommeil_duree_statut": "Environ 1 h sous ton besoin (8 h 16)",
+    "sommeil_besoin": 496,
+    "sommeil_besoin_statut": "Selon Garmin"
    }
   ]
  }

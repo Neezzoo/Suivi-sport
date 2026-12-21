@@ -3579,12 +3579,208 @@
    "date": "2026-12-19",
    "title": "Upper Hors série",
    "notes": "Séance hors programme. Charges données de mémoire par Enzo le 21/12.",
-   "consignes": "## Exercices faits\n- Tractions : poids du corps, 10 / 10 / 8\n- Tirage horizontal : 59 kg, 10 / 9 / 8 / 8\n- Développé couché à la barre : 40 kg ×14, 50 kg ×10, 60 kg ×4\n- Poulie vis-à-vis vers le haut (haut des pecs) : 6,8 kg, 15 / 12 / 12 / 12\n- Face pull : 31 kg, 15 / 15 / 12\n- Élévations latérales : 4,5 kg, 15 ×4\n- Curl marteau à la corde, poulie : 20 kg, 10 ×4\n- Extension triceps derrière la tête, poulie : 20 kg, 10 ×4",
    "cr": {
     "avis": "Séance complète et équilibrée entre poussée et tirage, avec le face pull dedans.",
     "progression": "3e upper de la semaine (Upper 1 le 14/12, Upper 2 le 16/12) : c'est du volume en plus, pas une séance de programme. La prochaine reste l'Upper 1.",
     "plus": "Face pull fait, et 72 h de repos depuis l'Upper 2 du 16/12.",
     "moins": "Tractions + tirage horizontal, c'est beaucoup de dos d'un coup. Au développé barre, la série à 60 kg ×4 est très lourde pour ton poignet droit et ton épaule gauche : en hors série, reste plutôt autour de 50 kg ×8-10."
+   },
+   "ex": [
+    [
+     "Tractions (poids du corps)",
+     "3",
+     "8-10",
+     "–"
+    ],
+    [
+     "Tirage horizontal",
+     "4",
+     "8-10",
+     "–"
+    ],
+    [
+     "Développé couché à la barre",
+     "3",
+     "4-14",
+     "–"
+    ],
+    [
+     "Poulie vis-à-vis vers le haut (haut des pecs)",
+     "4",
+     "12-15",
+     "–"
+    ],
+    [
+     "Face pull",
+     "3",
+     "12-15",
+     "–"
+    ],
+    [
+     "Élévations latérales",
+     "4",
+     "15",
+     "–"
+    ],
+    [
+     "Curl marteau à la corde, poulie",
+     "4",
+     "10",
+     "–"
+    ],
+    [
+     "Extension triceps derrière la tête, poulie",
+     "4",
+     "10",
+     "–"
+    ]
+   ],
+   "sets": {
+    "0": [
+     [
+      {
+       "r": "10"
+      },
+      {
+       "r": "10"
+      },
+      {
+       "r": "8"
+      }
+     ]
+    ],
+    "1": [
+     [
+      {
+       "kg": "59",
+       "r": "10"
+      },
+      {
+       "kg": "59",
+       "r": "9"
+      },
+      {
+       "kg": "59",
+       "r": "8"
+      },
+      {
+       "kg": "59",
+       "r": "8"
+      }
+     ]
+    ],
+    "2": [
+     [
+      {
+       "kg": "40",
+       "r": "14"
+      },
+      {
+       "kg": "50",
+       "r": "10"
+      },
+      {
+       "kg": "60",
+       "r": "4"
+      }
+     ]
+    ],
+    "3": [
+     [
+      {
+       "kg": "6,8",
+       "r": "15"
+      },
+      {
+       "kg": "6,8",
+       "r": "12"
+      },
+      {
+       "kg": "6,8",
+       "r": "12"
+      },
+      {
+       "kg": "6,8",
+       "r": "12"
+      }
+     ]
+    ],
+    "4": [
+     [
+      {
+       "kg": "31",
+       "r": "15"
+      },
+      {
+       "kg": "31",
+       "r": "15"
+      },
+      {
+       "kg": "31",
+       "r": "12"
+      }
+     ]
+    ],
+    "5": [
+     [
+      {
+       "kg": "4,5",
+       "r": "15"
+      },
+      {
+       "kg": "4,5",
+       "r": "15"
+      },
+      {
+       "kg": "4,5",
+       "r": "15"
+      },
+      {
+       "kg": "4,5",
+       "r": "15"
+      }
+     ]
+    ],
+    "6": [
+     [
+      {
+       "kg": "20",
+       "r": "10"
+      },
+      {
+       "kg": "20",
+       "r": "10"
+      },
+      {
+       "kg": "20",
+       "r": "10"
+      },
+      {
+       "kg": "20",
+       "r": "10"
+      }
+     ]
+    ],
+    "7": [
+     [
+      {
+       "kg": "20",
+       "r": "10"
+      },
+      {
+       "kg": "20",
+       "r": "10"
+      },
+      {
+       "kg": "20",
+       "r": "10"
+      },
+      {
+       "kg": "20",
+       "r": "10"
+      }
+     ]
+    ]
    }
   }
  ],

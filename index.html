@@ -370,6 +370,9 @@ function sumHTML(name,sets){
 /* Exercices : clé de stockage stable (e[4].k), anciens exos gardés pour l'historique (e[4].old),
    reprise de la dernière fois depuis l'ancien format (e[4].from = ["clé.partie", ...]) */
 function exList(P){return P.ex.concat(P.old||[]).map(function(e,i){var o=e[4]||{};return {e:e,k:String(o.k!=null?o.k:i),old:!!o.old,from:o.from};});}
+/* Programme d'une séance : U1/U2, ou liste d'exercices propre à la séance (hors série, s.ex) */
+function progOf(s){if(s.prog&&S.program[s.prog])return S.program[s.prog];if(s.ex&&s.ex.length)return {name:s.title||'Upper Hors série',focus:'Hors programme',ex:s.ex,custom:true};return null;}
+function lastOf(s){return s.prog&&S.program[s.prog]?lastSets(s.prog,s.id):{};}
 function activeEx(P){return exList(P).filter(function(x){return !x.old;});}
 function nSeries(P){return activeEx(P).reduce(function(a,x){return a+(parseInt(x.e[1],10)||0)*parts(x.e[0]).length;},0);}
 function lastFor(x,last){
@@ -643,9 +646,9 @@ function card(s,c){
   if(tab==='semaine') pills='<span class="pill" style="color:'+SP[k].c+'">'+SP[k].label+'</span>'+pills;
   var m=FIELDS[k].concat(GF[k].filter(function(f){return f[0]!=='te'&&f[0]!=='tean'&&f[0]!=='calories'&&f[0]!=='bassin';})).filter(function(f){return s[f[0]];}).map(function(f){return '<span>'+f[1]+' <b class="num">'+esc(s[f[0]])+'</b>'+(f[2]?' '+f[2]:'')+'</span>';}).join('');
   var ch='';
-  if(k==='muscu'&&s.prog&&S.program[s.prog]&&(s.sets||s.exNotes)){
+  if(k==='muscu'&&progOf(s)&&(s.sets||s.exNotes)){
     var rows='',sets=s.sets||{},exn=s.exNotes||{};
-    exList(S.program[s.prog]).forEach(function(x){
+    exList(progOf(s)).forEach(function(x){
       var e=x.e,i=x.k,t=hasData(sets[i])?sumHTML(e[0],sets[i]):'';
       if(t||exn[i])rows+='<span>'+esc(e[0])+(exn[i]?'<br><i>'+esc(exn[i])+'</i>':'')+'</span><b class="num">'+t+'</b>';
     });
@@ -667,9 +670,9 @@ function detailView(){
   var h='<div class="ov" data-act="close-bg"><div class="dlg wide" role="dialog" aria-modal="true" aria-labelledby="det-t" style="--c:'+SP[k].c+'">'+
     '<div class="eyebrow">'+SP[k].label+'</div><h3 id="det-t" style="color:'+SP[k].c+'">'+esc(s.title||SP[k].label)+'</h3><div class="dmeta">'+meta+'</div>';
   if(c.flag[s.id]) h+='<div class="alert">Cette séance est en conflit de placement avec une autre (upper et natation trop proches). Regarde l\'onglet Semaine.</div>';
-  if(k==='muscu'&&s.prog&&S.program[s.prog]){
-    var P=S.program[s.prog],last=lastSets(s.prog,s.id),sets=s.sets||{},exn=s.exNotes||{};
-    if(S.program.warmup) h+='<div class="dsec">'+md(S.program.warmup)+'</div>';
+  if(k==='muscu'&&progOf(s)){
+    var P=progOf(s),last=lastOf(s),sets=s.sets||{},exn=s.exNotes||{};
+    if(S.program.warmup&&!P.custom) h+='<div class="dsec">'+md(S.program.warmup)+'</div>';
     var xs=activeEx(P);
     if(s.status==='fait'){var xd=exList(P).filter(function(x){return hasData(sets[x.k])||exn[x.k];});if(xd.length)xs=xd;}
     h+='<div class="dsec"><div class="cons"><h4>'+esc(P.name)+' · '+esc(P.focus)+' · '+nSeries(P)+' séries</h4></div><div class="tw"><table><thead><tr><th>Exercice</th><th>Séries</th><th>Reps</th><th>Repos</th><th>'+(s.status==='fait'?'Fait ce jour-là':'Dernière fois')+'</th></tr></thead><tbody>';
@@ -721,7 +724,9 @@ function dialog(){
   var h='<div class="ov" data-act="close-bg"><div class="dlg'+(k==='muscu'?' wide':'')+'" role="dialog" aria-modal="true" aria-labelledby="dlg-t"><h3 id="dlg-t" style="color:'+SP[k].c+'">'+(modal.isNew?'Nouvelle séance':'Séance')+' · '+SP[k].label+'</h3>'+
     '<div class="seg" role="group" aria-label="Statut"><button type="button" data-act="st" data-v="prevu" aria-pressed="'+(s.status==='prevu')+'">À faire</button><button type="button" data-act="st" data-v="fait" aria-pressed="'+(s.status==='fait')+'">Faite</button></div>'+
     '<div class="grid">';
-  if(k==='muscu'){
+  if(k==='muscu'&&!s.prog&&s.ex&&s.ex.length){
+    h+='<div class="f"><label for="f-title">Titre</label><input id="f-title" data-k="title" value="'+esc(s.title)+'"></div>';
+  } else if(k==='muscu'){
     h+='<div class="f"><label for="f-prog">Séance</label><select id="f-prog" data-k="prog">'+['U1','U2'].map(function(p){return '<option value="'+p+'"'+(s.prog===p?' selected':'')+'>'+esc(S.program[p].name)+'</option>';}).join('')+'</select></div>';
   } else {
     h+='<div class="f"><label for="f-title">Titre</label><input id="f-title" data-k="title" value="'+esc(s.title)+'" placeholder="Ex. 4 × 400 m"></div>';
@@ -737,7 +742,7 @@ function dialog(){
   if(k!=='muscu') h+='<div class="f full"><label for="f-cons">Consignes</label><textarea id="f-cons" data-k="consignes" rows="8" placeholder="## Échauffement&#10;- 200 m souple">'+esc(s.consignes)+'</textarea></div>';
   h+='<div class="f full"><label for="f-notes">Notes</label><textarea id="f-notes" data-k="notes" placeholder="Sensations, douleurs, ce qui a changé">'+esc(s.notes)+'</textarea></div></div>';
   if(k==='muscu'){
-    var P=S.program[s.prog||'U1'],last=lastSets(s.prog||'U1',s.id),sets=s.sets||{},exn=s.exNotes||{};
+    var P=progOf(s)||S.program.U1,last=progOf(s)?lastOf(s):lastSets('U1',s.id),sets=s.sets||{},exn=s.exNotes||{};
     h+='<div class="hint">Note le poids et les reps de chaque série. En gris : ce que tu as fait la dernière fois. Laisse vide ce que tu n\'as pas fait.</div><div class="exs">';
     exList(P).filter(function(x){if(x.old)return hasData(sets[x.k])||exn[x.k];if(x.from&&!hasData(sets[x.k])&&x.from.some(function(f){return hasData(sets[String(f).split('.')[0]]);}))return false;return true;}).forEach(function(x){
       var e=x.e,i=x.k,lf=lastFor(x,last),n=Math.max(parseInt(e[1],10)||3,(sets[i]||[]).reduce(function(a,pt){return Math.max(a,(pt||[]).length);},0)),ps=parts(e[0]);
@@ -773,7 +778,7 @@ function readForm(){
     });
     for(var key in s.sets){var ex2=s.sets[key];for(var a=0;a<ex2.length;a++){ex2[a]=ex2[a]||[];for(var b=0;b<ex2[a].length;b++)ex2[a][b]=ex2[a][b]||{};}}
     root.querySelectorAll('[data-exn]').forEach(function(el){if(el.value.trim())s.exNotes[el.dataset.exn]=el.value.trim();});
-    s.title=S.program[s.prog].name;
+    if(s.prog&&S.program[s.prog])s.title=S.program[s.prog].name;
   }
 }
 

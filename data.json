@@ -3782,6 +3782,22 @@
      ]
     ]
    }
+  },
+  {
+   "id": "k4",
+   "sport": "kine",
+   "status": "fait",
+   "date": "2026-12-22",
+   "title": "Kiné · séance test (dernière)",
+   "duree": "28:39",
+   "zone": "Reprise après entorse",
+   "fc": "139",
+   "fcmax": "180",
+   "te": "2,6",
+   "tean": "2,2",
+   "calories": "296",
+   "garmin": true,
+   "notes": "Séance test chez le kiné : poussée forte et longue, sauts rapides, sauts de course. Normalement la dernière séance de kiné : la suite se fait en autonomie.\nGarmin (profil Cardio) : 28:39, FC moy. 139 bpm, max 180, bénéfice Sprint (anaérobie), TE 2,6 aérobie / 2,2 anaérobie, charge 73, 296 kcal, sueur 381 ml.\nZones : Z5 (>178) 0:06, Z4 (159-178) 3:13, Z3 (139-158) 12:02, Z2 (119-138) 9:17, Z1 (100-118) 3:39."
   }
  ],
  "sante": {

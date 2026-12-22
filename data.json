@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 46,
+ "seq": 47,
  "cap": {
   "reprise": true,
   "depuis": "2026-11-18"
@@ -3798,6 +3798,154 @@
    "calories": "296",
    "garmin": true,
    "notes": "Séance test chez le kiné : poussée forte et longue, sauts rapides, sauts de course. Normalement la dernière séance de kiné : la suite se fait en autonomie.\nGarmin (profil Cardio) : 28:39, FC moy. 139 bpm, max 180, bénéfice Sprint (anaérobie), TE 2,6 aérobie / 2,2 anaérobie, charge 73, 296 kcal, sueur 381 ml.\nZones : Z5 (>178) 0:06, Z4 (159-178) 3:13, Z3 (139-158) 12:02, Z2 (119-138) 9:17, Z1 (100-118) 3:39."
+  },
+  {
+   "id": "s47",
+   "sport": "muscu",
+   "status": "fait",
+   "date": "2026-12-21",
+   "title": "Upper 2",
+   "prog": "U2",
+   "sets": {
+    "0": [
+     [
+      {
+       "kg": "61",
+       "r": "12"
+      },
+      {
+       "kg": "61",
+       "r": "10"
+      },
+      {
+       "kg": "61",
+       "r": "10"
+      },
+      {
+       "kg": "61",
+       "r": "10"
+      }
+     ]
+    ],
+    "1": [
+     [
+      {
+       "kg": "41",
+       "r": "12"
+      },
+      {
+       "kg": "45",
+       "r": "10"
+      },
+      {
+       "kg": "45",
+       "r": "8"
+      },
+      {
+       "kg": "45",
+       "r": "8"
+      }
+     ]
+    ],
+    "2": [
+     [
+      {
+       "kg": "45",
+       "r": "12"
+      },
+      {
+       "kg": "52",
+       "r": "11"
+      },
+      {
+       "kg": "52",
+       "r": "10"
+      },
+      {
+       "kg": "52",
+       "r": "10"
+      }
+     ]
+    ],
+    "3": [
+     [
+      {
+       "kg": "6,8",
+       "r": "15"
+      },
+      {
+       "kg": "6,8",
+       "r": "15"
+      },
+      {
+       "kg": "6,8",
+       "r": "12"
+      },
+      {
+       "kg": "6,8",
+       "r": "12"
+      }
+     ]
+    ],
+    "6": [
+     [
+      {
+       "kg": "24,8",
+       "r": "14"
+      },
+      {
+       "kg": "27",
+       "r": "9"
+      },
+      {
+       "kg": "27",
+       "r": "8"
+      },
+      {
+       "kg": "24,8",
+       "r": "10"
+      }
+     ]
+    ],
+    "7": [
+     [
+      {
+       "kg": "32",
+       "r": "12"
+      },
+      {
+       "kg": "32",
+       "r": "12"
+      },
+      {
+       "kg": "32",
+       "r": "12"
+      },
+      {
+       "kg": "32",
+       "r": "12"
+      },
+      {
+       "kg": "32",
+       "r": "12"
+      }
+     ]
+    ]
+   },
+   "exNotes": {
+    "1": "Machine : 41 kg ×12 puis 45 kg sur les 3 séries suivantes.",
+    "2": "Machine. Le 21/12 : 1 série à 45 kg ×12 avant la coupure ; exercice repris du début le 22/12 (séries ci-contre).",
+    "3": "Poulie vis-à-vis, par bras.",
+    "6": "Poulie haute : 24,8 ×14, 27 ×9 et ×8, puis retour à 24,8 ×10.",
+    "7": "Curl pupitre machine, 5 séries (une de plus que prévu)."
+   },
+   "notes": "Upper 2 coupée le 21/12 (tirage vertical, militaire, 1 série de tirage poitrine), terminée le 22/12 après la kiné. Le 22/12 : 1 série de tractions ×10 en échauffement. Pas de face pull (U1 seulement).",
+   "cr": {
+    "avis": "Grosse séance en deux morceaux, avec des progrès nets sur le tirage poitrine et le curl, mais le militaire monte trop vite.",
+    "progression": "Tirage vertical 61 kg à 12/10/10/10 (comme le 16/12). Militaire 41 ×12 puis 45 kg à 10/8/8 (contre 41 kg à 12/12/10/8). Tirage poitrine machine 52 kg à 11/10/10 (contre 45 kg à 12/12/10/10 le 12/12, 1re fois à 52). Vis-à-vis 6,8 kg à 15/15/12/12 (contre 15/15/10/12). Extension triceps 27 kg ×9/8 (contre 24 kg à 12/10/10/10). Curl pupitre 32 kg ×12 sur 5 séries (contre 27 kg ×12 ×4) : gros saut.",
+    "plus": "Tirage poitrine passé à 52 kg avec 10 reps minimum. Vis-à-vis plus régulier (plus de chute à 10). Curl pupitre 12 partout même 5 kg plus lourd.",
+    "moins": "Militaire à 45 kg : au-dessus du plafond conseillé pour l'épaule gauche, reste à 41 kg et vise 12 partout. Extension à 27 kg trop lourde (9/8) : reste à 24,8 jusqu'à 12 ×4. 5e série de curl inutile : 4 suffisent. Séance coupée en deux sur deux jours, donc les comparaisons sont approximatives."
+   }
   }
  ],
  "sante": {

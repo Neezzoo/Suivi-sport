@@ -3939,13 +3939,18 @@
     "6": "Poulie haute : 24,8 ×14, 27 ×9 et ×8, puis retour à 24,8 ×10.",
     "7": "Curl pupitre machine, 5 séries (une de plus que prévu)."
    },
-   "notes": "Upper 2 coupée le 21/12 (tirage vertical, militaire, 1 série de tirage poitrine), terminée le 22/12 après la kiné. Le 22/12 : 1 série de tractions ×10 en échauffement. Pas de face pull (U1 seulement).",
+   "notes": "Upper 2 faite en deux fois : partie 1 le 21/12 (tirage vertical, militaire, 1 série de tirage poitrine), partie 2 le 22/12 après la kiné. Le 22/12 : 1 série de tractions ×10 en échauffement. Pas de face pull (U1 seulement).",
    "cr": {
     "avis": "Grosse séance en deux morceaux, avec des progrès nets sur le tirage poitrine et le curl, mais le militaire monte trop vite.",
     "progression": "Tirage vertical 61 kg à 12/10/10/10 (comme le 16/12). Militaire 41 ×12 puis 45 kg à 10/8/8 (contre 41 kg à 12/12/10/8). Tirage poitrine machine 52 kg à 11/10/10 (contre 45 kg à 12/12/10/10 le 12/12, 1re fois à 52). Vis-à-vis 6,8 kg à 15/15/12/12 (contre 15/15/10/12). Extension triceps 27 kg ×9/8 (contre 24 kg à 12/10/10/10). Curl pupitre 32 kg ×12 sur 5 séries (contre 27 kg ×12 ×4) : gros saut.",
     "plus": "Tirage poitrine passé à 52 kg avec 10 reps minimum. Vis-à-vis plus régulier (plus de chute à 10). Curl pupitre 12 partout même 5 kg plus lourd.",
     "moins": "Militaire à 45 kg : au-dessus du plafond conseillé pour l'épaule gauche, reste à 41 kg et vise 12 partout. Extension à 27 kg trop lourde (9/8) : reste à 24,8 jusqu'à 12 ×4. 5e série de curl inutile : 4 suffisent. Séance coupée en deux sur deux jours, donc les comparaisons sont approximatives."
-   }
+   },
+   "date2": "2026-12-22",
+   "parts": [
+    "U2 partie 1",
+    "U2 partie 2"
+   ]
   }
  ],
  "sante": {

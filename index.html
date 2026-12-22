@@ -350,8 +350,12 @@ function conflicts(){
   }
   return {list:out,flag:flag};
 }
-function lbl(s){return s.title+' le '+fmtD(s.date);}
+function lbl(s){return s.title+' le '+fmtS(s);}
 function fmtD(s){var d=pd(s);return d?d.getDate()+' '+MOIS[d.getMonth()]:'';}
+/* Séance faite en 2 jours : date = 1er jour, date2 = 2e jour, parts = libellés calendrier */
+function fmtS(s){var d=pd(s.date),e=pd(s.date2);if(d&&e)return d.getDate()+(d.getMonth()===e.getMonth()?'':' '+MOIS[d.getMonth()])+'-'+fmtD(s.date2);return fmtD(s.date);}
+function onDay(s,k){return s.date===k||s.date2===k;}
+function dayTitle(s,k){return s.parts&&s.date2?s.parts[k===s.date2?1:0]:(s.title||SP[s.sport].label);}
 
 /* Musculation : séries notées (poids + reps), super-sets découpés en deux exercices */
 function parts(name){var m=name.match(/^Super-set\s+(.*)$/i);return m?m[1].split(' / ').map(function(x){return x.trim();}):[name];}
@@ -378,14 +382,14 @@ function nSeries(P){return activeEx(P).reduce(function(a,x){return a+(parseInt(x
 function lastFor(x,last){
   if(last[x.k])return last[x.k];
   if(!x.from)return null;
-  var d=null,sets=x.from.map(function(f){var q=String(f).split('.'),l=last[q[0]];if(!l)return [];if(!d)d=l.date;return (l.sets||[])[+q[1]||0]||[];});
-  return d?{sets:sets,date:d}:null;
+  var d=null,dl=null,sets=x.from.map(function(f){var q=String(f).split('.'),l=last[q[0]];if(!l)return [];if(!d){d=l.date;dl=l.dl;}return (l.sets||[])[+q[1]||0]||[];});
+  return d?{sets:sets,date:d,dl:dl}:null;
 }
 function lastSets(prog,exclude){
   var done=S.sessions.filter(function(s){return s.sport==='muscu'&&s.prog===prog&&s.status==='fait'&&s.sets&&s.id!==exclude;})
     .sort(function(a,b){return (b.date||'')>(a.date||'')?1:-1;});
   var res={};
-  done.forEach(function(s){for(var k in s.sets){if(res[k]==null&&hasData(s.sets[k]))res[k]={sets:s.sets[k],date:s.date};}});
+  done.forEach(function(s){for(var k in s.sets){if(res[k]==null&&hasData(s.sets[k]))res[k]={sets:s.sets[k],date:s.date,dl:fmtS(s)};}});
   return res;
 }
 
@@ -471,16 +475,16 @@ function calPanel(){
     '<div class="cal">'+['Lun','Mar','Mer','Jeu','Ven','Sam','Dim'].map(function(x){return '<div class="dow">'+x+'</div>';}).join('');
   var hp=healthDays();
   for(var d=new Date(start);d<=end;d.setDate(d.getDate()+1)){
-    var k=iso(d),ev=S.sessions.filter(function(s){return s.date===k;});
+    var k=iso(d),ev=S.sessions.filter(function(s){return onDay(s,k);});
     h+='<div class="day'+(d.getMonth()!==m?' out':'')+(k===iso(t)?' today':'')+(k===calSel?' sel':'')+'" data-act="cal-day" data-d="'+k+'"><span class="n">'+d.getDate()+'</span>'+
-      ev.map(function(s){return '<button class="ev '+s.status+'" data-open="'+s.id+'" style="--c:'+SP[s.sport].c+'" title="'+esc(s.title||'')+'"><span class="l">'+esc(s.title||SP[s.sport].label)+'</span><span class="s">'+evShort(s)+'</span></button>';}).join('')+
+      ev.map(function(s){return '<button class="ev '+s.status+'" data-open="'+s.id+'" style="--c:'+SP[s.sport].c+'" title="'+esc(dayTitle(s,k))+'"><span class="l">'+esc(dayTitle(s,k))+'</span><span class="s">'+evShort(s)+'</span></button>';}).join('')+
       (hp[k]?'<button class="ev '+hp[k]+'" data-tab="sante" style="--c:var(--sante)" title="Point performance et santé"><span class="l">Point santé</span><span class="s">Santé</span></button>':'')+'</div>';
   }
   h+='</div>';
   var sd=pd(calSel);
   if(sd&&sd.getFullYear()===y&&sd.getMonth()===m){
-    var se=S.sessions.filter(function(s){return s.date===calSel;});
-    h+='<div class="group-title">'+JOURS[dayIdx(sd)]+' '+fmtD(calSel)+'</div><div class="dsel">'+(se.length?se.map(function(s){return '<span class="chip '+s.status+'" data-open="'+s.id+'" style="--c:'+SP[s.sport].c+'"><span class="d">'+SP[s.sport].label+'</span><span class="x">'+esc(s.title||'')+(s.status==='prevu'?' · à faire':'')+'</span></span>';}).join(''):(hp[calSel]?'':'<span class="hint">Repos</span>'))+
+    var se=S.sessions.filter(function(s){return onDay(s,calSel);});
+    h+='<div class="group-title">'+JOURS[dayIdx(sd)]+' '+fmtD(calSel)+'</div><div class="dsel">'+(se.length?se.map(function(s){return '<span class="chip '+s.status+'" data-open="'+s.id+'" style="--c:'+SP[s.sport].c+'"><span class="d">'+SP[s.sport].label+'</span><span class="x">'+esc(s.date2?dayTitle(s,calSel):(s.title||''))+(s.status==='prevu'?' · à faire':'')+'</span></span>';}).join(''):(hp[calSel]?'':'<span class="hint">Repos</span>'))+
       (hp[calSel]?'<span class="chip '+hp[calSel]+'" data-tab="sante" style="--c:var(--sante)"><span class="d">Santé</span><span class="x">Point performance et santé'+(hp[calSel]==='prevu'?' · à faire':'')+'</span></span>':'')+'</div>';
   }
   h+='<p class="hint" style="margin:0">Flèches ou glisser pour changer de mois. Touche un jour pour voir ses séances, une séance pour ouvrir sa fiche.</p>';
@@ -623,7 +627,7 @@ function programBlock(){
     h+='<div class="prog-col"><div class="prog-head"><h3>'+esc(P.name)+'</h3><span class="hint">'+esc(P.focus)+' · <b>'+nSeries(P)+' séries</b></span></div><div class="tw"><table><thead><tr><th>Exercice</th><th>Séries</th><th>Reps</th><th>Repos</th><th>Dernière fois</th></tr></thead><tbody>';
     activeEx(P).forEach(function(x){
       var e=x.e,l=lastFor(x,last);
-      h+='<tr><td>'+esc(e[0])+'</td><td class="c" data-l="Séries">'+esc(e[1])+'</td><td class="c" data-l="Reps">'+esc(e[2])+'</td><td class="c" data-l="Repos">'+esc(e[3])+'</td><td class="last num" data-l="'+(typeof s==='object'&&s&&s.status==='fait'?'Ce jour-là':'Dernière fois')+'">'+(l?sumHTML(e[0],l.sets)+(l.date?'<div class="hint">'+fmtD(l.date)+'</div>':''):'<span class="hint">à noter</span>')+'</td></tr>';
+      h+='<tr><td>'+esc(e[0])+'</td><td class="c" data-l="Séries">'+esc(e[1])+'</td><td class="c" data-l="Reps">'+esc(e[2])+'</td><td class="c" data-l="Repos">'+esc(e[3])+'</td><td class="last num" data-l="'+(typeof s==='object'&&s&&s.status==='fait'?'Ce jour-là':'Dernière fois')+'">'+(l?sumHTML(e[0],l.sets)+(l.date?'<div class="hint">'+(l.dl||fmtD(l.date))+'</div>':''):'<span class="hint">à noter</span>')+'</td></tr>';
     });
     h+='</tbody></table></div></div>';
   });
@@ -636,7 +640,8 @@ function programBlock(){
 
 function card(s,c){
   var d=pd(s.date),k=s.sport;
-  var dt=d?'<div class="date"><span class="d num">'+d.getDate()+'</span><span class="m">'+MOIS[d.getMonth()]+'</span></div>'
+  var d2=pd(s.date2);
+  var dt=d?'<div class="date"><span class="d num">'+d.getDate()+(d2?'-'+d2.getDate():'')+'</span><span class="m">'+MOIS[d.getMonth()]+'</span></div>'
           :'<div class="date none"><span class="d">'+(s.status==='prevu'?'À caler':'Date non notée')+'</span></div>';
   var pills='';
   if(s.status==='prevu'&&d&&iso(d)===iso(today())) pills+='<span class="pill ok">Aujourd\'hui</span>';
@@ -665,7 +670,7 @@ function card(s,c){
 function detailView(){
   var s=S.sessions.find(function(x){return x.id===detail;});if(!s){detail=null;return '';}
   var k=s.sport,c=conflicts();
-  var meta='<span>'+(s.date?'Le <b>'+fmtD(s.date)+'</b>':(s.status==='prevu'?'<b>À caler</b>':'Date non notée'))+'</span><span><b>'+(s.status==='fait'?'Faite':'À faire')+'</b></span>';
+  var meta='<span>'+(s.date?(s.date2?'Les <b>':'Le <b>')+fmtS(s)+'</b>':(s.status==='prevu'?'<b>À caler</b>':'Date non notée'))+'</span><span><b>'+(s.status==='fait'?'Faite':'À faire')+'</b></span>';
   FIELDS[k].forEach(function(f){if(s[f[0]])meta+='<span>'+f[1]+' <b class="num">'+esc(s[f[0]])+'</b>'+(f[2]?' '+f[2]:'')+'</span>';});
   var h='<div class="ov" data-act="close-bg"><div class="dlg wide" role="dialog" aria-modal="true" aria-labelledby="det-t" style="--c:'+SP[k].c+'">'+
     '<div class="eyebrow">'+SP[k].label+'</div><h3 id="det-t" style="color:'+SP[k].c+'">'+esc(s.title||SP[k].label)+'</h3><div class="dmeta">'+meta+'</div>';
@@ -713,7 +718,7 @@ function garminBlock(k,done){
   h+='<div class="tw gtab"><table><thead><tr><th>Séance</th>'+cols.map(function(f){return '<th>'+f[1]+(f[2]?' <span style="text-transform:none">('+f[2]+')</span>':'')+'</th>';}).join('')+'<th>Spécificités</th></tr></thead><tbody>';
   g.forEach(function(s){
     var sp=spec.filter(function(f){return s[f[0]];}).map(function(f){return (f[1]?f[1]+' ':'')+esc(s[f[0]])+(f[2]?' '+f[2]:'');}).join(' · ');
-    h+='<tr data-open="'+s.id+'" style="cursor:pointer"><td>'+(s.date?fmtD(s.date)+' · ':'')+esc(s.title||'')+'</td>'+cols.map(function(f){return '<td class="c num" data-l="'+f[1]+(f[2]?' ('+f[2]+')':'')+'">'+esc(s[f[0]]||'–')+'</td>';}).join('')+'<td class="last" data-l="Spécificités">'+(sp||'–')+'</td></tr>';
+    h+='<tr data-open="'+s.id+'" style="cursor:pointer"><td>'+(s.date?fmtS(s)+' · ':'')+esc(s.title||'')+'</td>'+cols.map(function(f){return '<td class="c num" data-l="'+f[1]+(f[2]?' ('+f[2]+')':'')+'">'+esc(s[f[0]]||'–')+'</td>';}).join('')+'<td class="last" data-l="Spécificités">'+(sp||'–')+'</td></tr>';
   });
   return h+'</tbody></table></div>';
 }

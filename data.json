@@ -3957,10 +3957,10 @@
    "sport": "velo",
    "status": "fait",
    "date": "2026-12-23",
-   "title": "EF résistance 8 puis 6-7",
+   "title": "EF résistance 8 puis 6-7 · 42 km",
    "duree": "1h30",
-   "distance": "",
-   "vitesse": "",
+   "distance": "42",
+   "vitesse": "28,0",
    "resistance": "8 puis 6-7 (moy. 7)",
    "fc": "149",
    "fcmax": "159",
@@ -3968,12 +3968,12 @@
    "tean": "0,0",
    "calories": "961",
    "garmin": true,
-   "notes": "Vélo de salle à 17h02, 1:30:00. Résistance 8 au début puis alternance 6 et 7 (moyenne 7, note d'Enzo sur Garmin). Distance inconnue (Garmin à 0 km). Garmin : Base (aérobie bas), ressenti Normal. Charge 108. 961 kcal au total (831 actives). À 45 min, Enzo galérait beaucoup plus que le 15/12 à résistance 8, toujours au-dessus de 150 bpm ; sur la courbe, la FC redescend vers 48-50 min (lecture approximative).",
+   "notes": "Vélo de salle à 17h02, 1:30:00. Résistance 8 au début puis alternance 6 et 7 (moyenne 7, note d'Enzo sur Garmin). Distance au compteur du vélo (Garmin à 0 km). Garmin : Base (aérobie bas), ressenti Normal. Charge 108. 961 kcal au total (831 actives). À 45 min, Enzo galérait beaucoup plus que le 15/12 à résistance 8, toujours au-dessus de 150 bpm ; sur la courbe, la FC redescend vers 48-50 min (lecture approximative).",
    "cr": {
     "avis": "Consigne appliquée : passé à 6-7 quand la FC restait au-dessus de 150, pas de finish. Résultat en EF (Base, 149 bpm moyen, anaérobie 0).",
-    "progression": "Même FC moyenne que le 15/12 (149) mais à résistance plus basse (moy. 7 contre 8) et max 159 au lieu de 157 : séance plus coûteuse. Explication probable, pas certaine : la fatigue de la kiné intense et de la fin d'Upper 2 la veille.",
+    "progression": "Le 15/12 : 41 km à 27,3 km/h, résistance 8 du début à la fin, 149 bpm, max 157. Ce 23/12 : 42 km à 28,0 km/h, même FC moyenne (149) mais résistance plus basse (moy. 7) et max 159 : un peu plus vite en pédalant plus facile, mais la résistance 8 était devenue trop coûteuse. Explication probable, pas certaine : la fatigue de la kiné intense et de la fin d'Upper 2 la veille.",
     "plus": "Tu as baissé la résistance au lieu de forcer, anaérobie 0,0, charge 108 et ressenti Normal.",
-    "moins": "Il a fallu baisser la résistance pour tenir 150 bpm, signe de fatigue. Distance non relevée."
+    "moins": "Il a fallu baisser la résistance pour tenir 150 bpm, signe de fatigue."
    }
   }
  ],

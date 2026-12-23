@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 47,
+ "seq": 48,
  "cap": {
   "reprise": true,
   "depuis": "2026-11-18"
@@ -3951,6 +3951,30 @@
     "U2 partie 1",
     "U2 partie 2"
    ]
+  },
+  {
+   "id": "s48",
+   "sport": "velo",
+   "status": "fait",
+   "date": "2026-12-23",
+   "title": "EF résistance 8 puis 6-7",
+   "duree": "1h30",
+   "distance": "",
+   "vitesse": "",
+   "resistance": "8 puis 6-7 (moy. 7)",
+   "fc": "149",
+   "fcmax": "159",
+   "te": "3,6",
+   "tean": "0,0",
+   "calories": "961",
+   "garmin": true,
+   "notes": "Vélo de salle à 17h02, 1:30:00. Résistance 8 au début puis alternance 6 et 7 (moyenne 7, note d'Enzo sur Garmin). Distance inconnue (Garmin à 0 km). Garmin : Base (aérobie bas), ressenti Normal. Charge 108. 961 kcal au total (831 actives). À 45 min, Enzo galérait beaucoup plus que le 15/12 à résistance 8, toujours au-dessus de 150 bpm ; sur la courbe, la FC redescend vers 48-50 min (lecture approximative).",
+   "cr": {
+    "avis": "Consigne appliquée : passé à 6-7 quand la FC restait au-dessus de 150, pas de finish. Résultat en EF (Base, 149 bpm moyen, anaérobie 0).",
+    "progression": "Même FC moyenne que le 15/12 (149) mais à résistance plus basse (moy. 7 contre 8) et max 159 au lieu de 157 : séance plus coûteuse. Explication probable, pas certaine : la fatigue de la kiné intense et de la fin d'Upper 2 la veille.",
+    "plus": "Tu as baissé la résistance au lieu de forcer, anaérobie 0,0, charge 108 et ressenti Normal.",
+    "moins": "Il a fallu baisser la résistance pour tenir 150 bpm, signe de fatigue. Distance non relevée."
+   }
   }
  ],
  "sante": {

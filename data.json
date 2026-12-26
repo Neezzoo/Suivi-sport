@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 48,
+ "seq": 49,
  "cap": {
   "reprise": true,
   "depuis": "2026-11-18"
@@ -3974,6 +3974,209 @@
     "progression": "Le 15/12 : 41 km à 27,3 km/h, résistance 8 du début à la fin, 149 bpm, max 157. Ce 23/12 : 42 km à 28,0 km/h, même FC moyenne (149) mais résistance plus basse (moy. 7) et max 159 : un peu plus vite en pédalant plus facile, mais la résistance 8 était devenue trop coûteuse. Explication probable, pas certaine : la fatigue de la kiné intense et de la fin d'Upper 2 la veille.",
     "plus": "Tu as baissé la résistance au lieu de forcer, anaérobie 0,0, charge 108 et ressenti Normal.",
     "moins": "Il a fallu baisser la résistance pour tenir 150 bpm, signe de fatigue."
+   }
+  },
+  {
+   "id": "s49",
+   "sport": "muscu",
+   "status": "fait",
+   "date": "2026-12-26",
+   "title": "Upper Hors série",
+   "notes": "Séance hors programme. Élévations : fourchette 15-12 donnée par Enzo. Tirage horizontal en unilatéral.",
+   "ex": [
+    [
+     "Tractions (poids du corps)",
+     "3",
+     "10",
+     "–"
+    ],
+    [
+     "Tirage horizontal unilatéral",
+     "3",
+     "12",
+     "–"
+    ],
+    [
+     "Développé couché à la barre",
+     "3",
+     "8-14",
+     "–"
+    ],
+    [
+     "Poulie vis-à-vis vers le bas",
+     "4",
+     "12",
+     "–"
+    ],
+    [
+     "Face pull",
+     "3",
+     "12",
+     "–"
+    ],
+    [
+     "Élévations latérales",
+     "3",
+     "12-15",
+     "–"
+    ],
+    [
+     "Curl",
+     "4",
+     "10-12",
+     "–"
+    ],
+    [
+     "Extension triceps derrière la tête, poulie",
+     "4",
+     "10-12",
+     "–"
+    ]
+   ],
+   "sets": {
+    "0": [
+     [
+      {
+       "r": "10"
+      },
+      {
+       "r": "10"
+      },
+      {
+       "r": "10"
+      }
+     ]
+    ],
+    "1": [
+     [
+      {
+       "kg": "41",
+       "r": "12"
+      },
+      {
+       "kg": "52",
+       "r": "12"
+      },
+      {
+       "kg": "52",
+       "r": "12"
+      }
+     ]
+    ],
+    "2": [
+     [
+      {
+       "kg": "40",
+       "r": "14"
+      },
+      {
+       "kg": "50",
+       "r": "12"
+      },
+      {
+       "kg": "60",
+       "r": "8"
+      }
+     ]
+    ],
+    "3": [
+     [
+      {
+       "kg": "6,8",
+       "r": "12"
+      },
+      {
+       "kg": "6,8",
+       "r": "12"
+      },
+      {
+       "kg": "6,8",
+       "r": "12"
+      },
+      {
+       "kg": "6,8",
+       "r": "12"
+      }
+     ]
+    ],
+    "4": [
+     [
+      {
+       "kg": "31",
+       "r": "12"
+      },
+      {
+       "kg": "31",
+       "r": "12"
+      },
+      {
+       "kg": "31",
+       "r": "12"
+      }
+     ]
+    ],
+    "5": [
+     [
+      {
+       "kg": "4,8",
+       "r": "12-15"
+      },
+      {
+       "kg": "4,8",
+       "r": "12-15"
+      },
+      {
+       "kg": "4,8",
+       "r": "12-15"
+      }
+     ]
+    ],
+    "6": [
+     [
+      {
+       "kg": "20",
+       "r": "12"
+      },
+      {
+       "kg": "20",
+       "r": "10"
+      },
+      {
+       "kg": "20",
+       "r": "10"
+      },
+      {
+       "kg": "20",
+       "r": "10"
+      }
+     ]
+    ],
+    "7": [
+     [
+      {
+       "kg": "20",
+       "r": "12"
+      },
+      {
+       "kg": "22",
+       "r": "10"
+      },
+      {
+       "kg": "22",
+       "r": "10"
+      },
+      {
+       "kg": "22",
+       "r": "10"
+      }
+     ]
+    ]
+   },
+   "cr": {
+    "avis": "Grosse séance complète et équilibrée, avec le face pull dedans, et un vrai progrès au développé barre.",
+    "progression": "Par rapport au hors série du 19/12 : tractions 10/10/10 (contre 10/10/8), tirage 52 kg ×12 (contre 59 kg à 10/9/8/8, mais en unilatéral, donc pas comparable), développé barre 60 kg ×8 (contre ×4), extension 22 kg ×10 (contre 20 ×10), face pull 31 kg mais 12 reps (contre 15/15/12).",
+    "plus": "Développé barre 60 kg ×8 : le double de reps à la même charge en une semaine. Tractions 10 partout. Face pull fait.",
+    "moins": "Seulement 2 uppers depuis le 21/12 et c'est la 2e séance hors programme en deux semaines : la prochaine doit être l'Upper 1 pour garder la progression du programme. 60 kg à la barre reste lourd pour le poignet droit et l'épaule gauche : n'y monte pas plus tant que 8-10 reps ne sont pas propres."
    }
   }
  ],

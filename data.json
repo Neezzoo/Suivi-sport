@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 49,
+ "seq": 50,
  "cap": {
   "reprise": true,
   "depuis": "2026-11-18"
@@ -4177,6 +4177,50 @@
     "progression": "Par rapport au hors série du 19/12 : tractions 10/10/10 (contre 10/10/8), tirage 52 kg ×12 (contre 59 kg à 10/9/8/8, mais en unilatéral, donc pas comparable), développé barre 60 kg ×8 (contre ×4), extension 22 kg ×10 (contre 20 ×10), face pull 31 kg mais 12 reps (contre 15/15/12).",
     "plus": "Développé barre 60 kg ×8 : le double de reps à la même charge en une semaine. Tractions 10 partout. Face pull fait.",
     "moins": "Seulement 2 uppers depuis le 21/12 et c'est la 2e séance hors programme en deux semaines : la prochaine doit être l'Upper 1 pour garder la progression du programme. 60 kg à la barre reste lourd pour le poignet droit et l'épaule gauche : n'y monte pas plus tant que 8-10 reps ne sont pas propres."
+   }
+  },
+  {
+   "id": "s50",
+   "sport": "velo",
+   "status": "fait",
+   "date": "2026-12-27",
+   "title": "Seuil 2×20 min · résist. 12 puis 15→13",
+   "duree": "1:13:38",
+   "resistance": "5 / 12 / 5 / 15-14-13 (1 min à 22) / 5",
+   "fc": "163",
+   "fcmax": "192",
+   "te": "5,0",
+   "tean": "2,0",
+   "calories": "947",
+   "garmin": true,
+   "notes": "Vélo de salle. Distance non relevée (Garmin à 0 km, compteur du vélo pas encore transmis).\nGarmin : bénéfice VO2 Max (aérobie haute), TE 5,0 aérobie / 2,0 anaérobie, charge 264, 947 kcal au total (840 actives), sueur 1 098 ml, ressenti Strong, effort Hard.\nZones Garmin : Z5 18:52, Z4 27:38, Z3 20:08, Z2 4:34, Z1 2:10.",
+   "tours": [
+    {
+     "label": "Résistance 5",
+     "temps": "15 min"
+    },
+    {
+     "label": "Résistance 12",
+     "temps": "20 min"
+    },
+    {
+     "label": "Résistance 5 (récup)",
+     "temps": "5 min"
+    },
+    {
+     "label": "Résistance 15 / 14 / 13, dont 1 min à 22",
+     "temps": "20 min"
+    },
+    {
+     "label": "Résistance 5 (retour au calme)",
+     "temps": "15 min"
+    }
+   ],
+   "cr": {
+    "avis": "Grosse séance de seuil, nettement plus dure que prévu : 2 blocs de 20 min au lieu de 3×8 min, à des résistances plus hautes (12 puis 15→13 au lieu de 11-12).",
+    "progression": "Le 22/09 (dernier seuil) : 46 min à résist. 14/13, 168 bpm moy., TE 4,5, anaérobie 0. Ce 27/12 : 40 min de travail en 2 blocs, 163 bpm moy. sur toute la séance (échauffement et retours au calme compris), TE 5,0 et anaérobie 2,0. Charge 264, la plus haute notée sur le vélo (191 le 09/10).",
+    "plus": "Résistances 12 à 15 tenues sur 2×20 min, ressenti Strong.",
+    "moins": "TE 5,0 et charge 264 : grosse fatigue à récupérer. Prévoir 48 h sans séance intense ; le prochain vélo reste en EF, et pas d'autre seuil avant 2 semaines."
    }
   }
  ],

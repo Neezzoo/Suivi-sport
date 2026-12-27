@@ -4184,7 +4184,7 @@
    "sport": "velo",
    "status": "fait",
    "date": "2026-12-27",
-   "title": "Seuil 2×20 min · résist. 12 puis 15→13",
+   "title": "Seuil 2×20 min · 36 km",
    "duree": "1:13:38",
    "resistance": "5 / 12 / 5 / 15-14-13 (1 min à 22) / 5",
    "fc": "163",
@@ -4193,7 +4193,7 @@
    "tean": "2,0",
    "calories": "947",
    "garmin": true,
-   "notes": "Vélo de salle. Distance non relevée (Garmin à 0 km, compteur du vélo pas encore transmis).\nGarmin : bénéfice VO2 Max (aérobie haute), TE 5,0 aérobie / 2,0 anaérobie, charge 264, 947 kcal au total (840 actives), sueur 1 098 ml, ressenti Strong, effort Hard.\nZones Garmin : Z5 18:52, Z4 27:38, Z3 20:08, Z2 4:34, Z1 2:10.",
+   "notes": "Vélo de salle. Distance au compteur du vélo : 36 km (Garmin à 0 km), soit 29,3 km/h. Résistance 12 au 1er bloc, 15 / 14 / 13 au 2e.\nGarmin : bénéfice VO2 Max (aérobie haute), TE 5,0 aérobie / 2,0 anaérobie, charge 264, 947 kcal au total (840 actives), sueur 1 098 ml, ressenti Strong, effort Hard.\nZones Garmin : Z5 18:52, Z4 27:38, Z3 20:08, Z2 4:34, Z1 2:10.",
    "tours": [
     {
      "label": "Résistance 5",
@@ -4221,7 +4221,9 @@
     "progression": "Le 22/09 (dernier seuil) : 46 min à résist. 14/13, 168 bpm moy., TE 4,5, anaérobie 0. Ce 27/12 : 40 min de travail en 2 blocs, 163 bpm moy. sur toute la séance (échauffement et retours au calme compris), TE 5,0 et anaérobie 2,0. Charge 264, la plus haute notée sur le vélo (191 le 09/10).",
     "plus": "Résistances 12 à 15 tenues sur 2×20 min, ressenti Strong.",
     "moins": "TE 5,0 et charge 264 : grosse fatigue à récupérer. Prévoir 48 h sans séance intense ; le prochain vélo reste en EF, et pas d'autre seuil avant 2 semaines."
-   }
+   },
+   "distance": "36",
+   "vitesse": "29,3"
   }
  ],
  "sante": {

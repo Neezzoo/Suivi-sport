@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 50,
+ "seq": 51,
  "cap": {
   "reprise": true,
   "depuis": "2026-11-18"
@@ -4224,6 +4224,150 @@
    },
    "distance": "36",
    "vitesse": "29,3"
+  },
+  {
+   "id": "s51",
+   "sport": "muscu",
+   "status": "fait",
+   "date": "2026-12-28",
+   "title": "Upper 2",
+   "prog": "U2",
+   "sets": {
+    "0": [
+     [
+      {
+       "kg": "61",
+       "r": "10"
+      },
+      {
+       "kg": "61",
+       "r": "10"
+      },
+      {
+       "kg": "61",
+       "r": "10"
+      },
+      {
+       "kg": "61",
+       "r": "10"
+      }
+     ]
+    ],
+    "1": [
+     [
+      {
+       "kg": "41",
+       "r": "12"
+      },
+      {
+       "kg": "45",
+       "r": "9"
+      },
+      {
+       "kg": "45",
+       "r": "9"
+      },
+      {
+       "kg": "45",
+       "r": "7"
+      }
+     ]
+    ],
+    "2": [
+     [
+      {
+       "kg": "52",
+       "r": "10"
+      },
+      {
+       "kg": "52",
+       "r": "10"
+      },
+      {
+       "kg": "52",
+       "r": "8"
+      },
+      {
+       "kg": "52",
+       "r": "10"
+      }
+     ]
+    ],
+    "3": [
+     [
+      {
+       "kg": "6,8",
+       "r": "12"
+      },
+      {
+       "kg": "9",
+       "r": "10"
+      },
+      {
+       "kg": "9",
+       "r": "10"
+      },
+      {
+       "kg": "9",
+       "r": "8"
+      }
+     ]
+    ],
+    "6": [
+     [
+      {
+       "kg": "24,8",
+       "r": "12"
+      },
+      {
+       "kg": "27",
+       "r": "8"
+      },
+      {
+       "kg": "27",
+       "r": "8"
+      },
+      {
+       "kg": "27",
+       "r": "8"
+      }
+     ]
+    ],
+    "7": [
+     [
+      {
+       "kg": "32",
+       "r": "12"
+      },
+      {
+       "kg": "32",
+       "r": "12"
+      },
+      {
+       "kg": "32",
+       "r": "9"
+      },
+      {
+       "kg": "32",
+       "r": "10"
+      }
+     ]
+    ]
+   },
+   "exNotes": {
+    "1": "Machine : 41 kg ×12 puis 45 kg sur les 3 séries suivantes. Fait après le tirage poitrine.",
+    "2": "Machine. Fait en 2e position, avant le militaire.",
+    "3": "Poulie vis-à-vis, par bras : 6,8 kg ×12 puis 9 kg.",
+    "6": "Poulie haute : 24,8 ×12 puis 27 kg ×8 ×3.",
+    "7": "Curl pupitre machine."
+   },
+   "notes": "Séance faite avec une préparation Garmin à 1 et une VFC basse (67), au lendemain du seuil vélo du 27/12. 24 séries, donc pas allégée. Ordre : tirage vertical, tirage poitrine, militaire, vis-à-vis, extension, curl. Pas de face pull (U1 seulement).",
+   "cr": {
+    "avis": "Séance complète malgré une récupération au plus bas : les charges tiennent, mais plusieurs exercices montent trop tôt et les reps chutent.",
+    "progression": "Tirage vertical 61 kg à 10 ×4 (contre 12/10/10/10 le 21/12). Tirage poitrine machine 52 kg à 10/10/8/10 (contre 11/10/10). Militaire 41 ×12 puis 45 kg à 9/9/7 (contre 10/8/8). Vis-à-vis 9 kg/bras à 10/10/8 (1re fois, contre 6,8 kg à 15/15/12/12). Extension 27 kg ×8 ×3 (contre 27 ×9/8). Curl pupitre 32 kg à 12/12/9/10 (contre 12 ×5).",
+    "plus": "Charges maintenues partout un jour de préparation à 1. Vis-à-vis passé à 9 kg. Curl 32 kg toujours à 12 sur les deux premières séries.",
+    "moins": "Pas allégée alors que la préparation était à 1 : la fatigue se voit (tirage vertical et curl en recul). Militaire encore à 45 kg, au-dessus du plafond épaule : retour à 41. Extension à 27 kg bloquée à 8 : rester à 24,8 jusqu'à 12 ×4. Prochain upper (Upper 1) pas avant le 31/12 et seulement si les indicateurs remontent."
+   }
   }
  ],
  "sante": {

@@ -4229,7 +4229,7 @@
  "sante": {
   "rythme": "Un point chaque semaine, le lundi matin, avant la séance du jour (les valeurs Garmin sont des moyennes sur 7 jours).",
   "intervalle": 7,
-  "prochain": "2026-12-28",
+  "prochain": "2027-01-04",
   "vars": [
    {
     "k": "vfc",
@@ -4281,6 +4281,13 @@
     "sens": "",
     "fmt": "hm",
     "aide": "Besoin moyen estimé par Garmin (âge, charge, récupération). Si la durée est en dessous, tu accumules une dette de sommeil."
+   },
+   {
+    "k": "fcrepos",
+    "label": "FC au repos moyenne 7 j",
+    "unit": "bpm",
+    "sens": "bas",
+    "aide": "Moyenne Garmin sur 7 jours. Si elle monte de 5 bpm ou plus au-dessus de ton habitude, c'est un signe de fatigue (ou de maladie)."
    },
    {
     "k": "ratio",
@@ -4354,6 +4361,38 @@
     "sommeil_duree_statut": "Environ 1 h sous ton besoin (8 h 16)",
     "sommeil_besoin": 496,
     "sommeil_besoin_statut": "Selon Garmin"
+   },
+   {
+    "date": "2026-12-28",
+    "vfc": 67,
+    "vfc_base": "75-117 (estimée sur le graphique)",
+    "vfc_statut": "Déséquilibré (sous la ligne de base) · nuit du 28 : 53 ms",
+    "prep": 1,
+    "prep_statut": "Très faible : sommeil 63 passable, récupération 80 h (besoin élevé), charge aiguë élevée, historique de sommeil passable, stress récent élevé",
+    "aigue": 601,
+    "aigue_statut": "Élevée",
+    "chronique": 360,
+    "ratio": 1.6,
+    "ratio_statut": "Élevé (au-dessus de 1,4)",
+    "vo2": null,
+    "vo2_statut": "Non fournie",
+    "fcrepos": 54,
+    "fcrepos_statut": "Environ 58 le 28 (lu sur le graphique)",
+    "sommeil": 70,
+    "sommeil_statut": "Passable",
+    "sommeil_duree": 425,
+    "sommeil_duree_statut": "1 h 34 sous ton besoin (8 h 39)",
+    "sommeil_besoin": 519,
+    "sommeil_besoin_statut": "Selon Garmin",
+    "focus": "Anaérobie 343 (au-dessus de la plage), aérobie élevée 296 (dans la plage), aérobie faible 783 (au-dessus). Garmin : « Au-dessus des objectifs ». Le volume est là, mais l'anaérobie monte encore (seuil du 27/12, uppers rapprochés).",
+    "avis": "Signal d'alerte clair : préparation à 1, VFC moyenne à 67 ms sous ta ligne de base (environ 75-117) et 53 ms la nuit du 28, en baisse depuis le 17/12 (88) puis le 21/12 (76). La charge a fortement grimpé : charge aiguë 601 contre 261 il y a une semaine, ratio 1,6, au-dessus de la zone sûre (0,8-1,4). C'est la semaine kiné + Upper 2 + vélo 23/12 + upper hors série 26/12 + seuil 27/12, avec un sommeil qui ne suit pas : score 70, 7 h 05 par nuit pour un besoin de 8 h 39, coucher moyen 01:51 et lever 09:20. FC au repos à 54 de moyenne mais environ 58 le 28 : le corps est fatigué. Ce n'est pas grave si tu lèves le pied maintenant, ça le devient si tu continues à charger.",
+    "conseils": [
+     "Aujourd'hui (28/12) : alléger l'Upper 2 (moins de séries, loin de l'échec).",
+     "Mardi 29 et mercredi 30 : repos ou marche, pas de séance.",
+     "Jeudi 31/12 : nouveau contrôle (préparation, VFC de la nuit) avant une natation facile.",
+     "Coucher avant minuit : c'est le levier n°1 (coucher moyen actuel 01:51).",
+     "Pas d'intensité (seuil, finish appuyé) tant que le ratio est au-dessus de 1,4."
+    ]
    }
   ]
  }

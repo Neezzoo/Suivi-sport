@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 51,
+ "seq": 52,
  "cap": {
   "reprise": true,
   "depuis": "2026-11-18"
@@ -4367,6 +4367,30 @@
     "progression": "Tirage vertical 61 kg à 10 ×4 (contre 12/10/10/10 le 21/12). Tirage poitrine machine 52 kg à 10/10/8/10 (contre 11/10/10). Militaire 41 ×12 puis 45 kg à 9/9/7 (contre 10/8/8). Vis-à-vis 9 kg/bras à 10/10/8 (1re fois, contre 6,8 kg à 15/15/12/12). Extension 27 kg ×8 ×3 (contre 27 ×9/8). Curl pupitre 32 kg à 12/12/9/10 (contre 12 ×5).",
     "plus": "Charges maintenues partout un jour de préparation à 1. Vis-à-vis passé à 9 kg. Curl 32 kg toujours à 12 sur les deux premières séries.",
     "moins": "Pas allégée alors que la préparation était à 1 : la fatigue se voit (tirage vertical et curl en recul). Militaire encore à 45 kg, au-dessus du plafond épaule : retour à 41. Extension à 27 kg bloquée à 8 : rester à 24,8 jusqu'à 12 ×4. Prochain upper (Upper 1) pas avant le 31/12 et seulement si les indicateurs remontent."
+   }
+  },
+  {
+   "id": "s52",
+   "sport": "velo",
+   "status": "fait",
+   "date": "2026-12-30",
+   "title": "EF résistance 8 · 42,5 km",
+   "duree": "1h30",
+   "distance": "42,5",
+   "vitesse": "28,3",
+   "resistance": "8",
+   "fc": "149",
+   "fcmax": "167",
+   "te": "3,4",
+   "tean": "0,4",
+   "calories": "1021",
+   "garmin": true,
+   "notes": "Vélo de salle à 11h39, 1:30:00. Distance notée dans le titre de l'activité (Garmin à 0 km), soit 28,3 km/h. Garmin : Base (aérobie bas), ressenti Fort(e). Charge 112, transpiration 1 305 ml, 1 021 kcal au total. Cardio stable autour de 150, puis montée à 167 dans les dernières minutes.",
+   "cr": {
+    "avis": "EF réussie à résistance 8 : 149 bpm moyen, bénéfice Base, anaérobie 0,4.",
+    "progression": "Le 15/12 : 41 km en 1h30 à résistance 8, 149 bpm, max 157. Ce 30/12 : 42,5 km dans les mêmes conditions et au même cardio moyen, soit 1,5 km de plus. Le 23/12 il avait fallu baisser à 6-7 pour tenir 150.",
+    "plus": "Résistance 8 tenue du début à la fin sous 150 bpm de moyenne, plus vite que le 15/12 au même cardio.",
+    "moins": "Ce jour-là, repos ou 45 min à 1 h maximum étaient conseillés à cause de la fatigue relevée le 28/12. Et la montée à 167 en fin de séance sort de l'EF."
    }
   }
  ],

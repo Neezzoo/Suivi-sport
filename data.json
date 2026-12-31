@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 52,
+ "seq": 53,
  "cap": {
   "reprise": true,
   "depuis": "2026-11-18"
@@ -4391,6 +4391,213 @@
     "progression": "Le 15/12 : 41 km en 1h30 à résistance 8, 149 bpm, max 157. Ce 30/12 : 42,5 km dans les mêmes conditions et au même cardio moyen, soit 1,5 km de plus. Le 23/12 il avait fallu baisser à 6-7 pour tenir 150.",
     "plus": "Résistance 8 tenue du début à la fin sous 150 bpm de moyenne, plus vite que le 15/12 au même cardio.",
     "moins": "Ce jour-là, repos ou 45 min à 1 h maximum étaient conseillés à cause de la fatigue relevée le 28/12. Et la montée à 167 en fin de séance sort de l'EF."
+   }
+  },
+  {
+   "id": "s53",
+   "sport": "muscu",
+   "status": "fait",
+   "date": "2026-12-31",
+   "title": "Upper Hors série",
+   "notes": "Séance hors programme avec les potes (compte comme l'Upper 1 de la semaine). 28 séries. Tirage horizontal à la poulie (deux mains). Élévations : 1re série simple, puis 2 séries en dégressif 6,8 → 4,5 kg.",
+   "ex": [
+    [
+     "Tractions (poids du corps)",
+     "3",
+     "10",
+     "–"
+    ],
+    [
+     "Tirage horizontal poulie",
+     "4",
+     "10",
+     "–"
+    ],
+    [
+     "Développé couché à la barre",
+     "3",
+     "7-12",
+     "–"
+    ],
+    [
+     "Poulie vis-à-vis vers le bas",
+     "4",
+     "10-12",
+     "–"
+    ],
+    [
+     "Face pull",
+     "3",
+     "14",
+     "–"
+    ],
+    [
+     "Élévations latérales poulie (dégressif)",
+     "3",
+     "8-16",
+     "–"
+    ],
+    [
+     "Curl marteau poulie",
+     "4",
+     "10",
+     "–"
+    ],
+    [
+     "Extension triceps derrière la tête, poulie",
+     "4",
+     "10-12",
+     "–"
+    ]
+   ],
+   "sets": {
+    "0": [
+     [
+      {
+       "r": "10"
+      },
+      {
+       "r": "10"
+      },
+      {
+       "r": "8"
+      }
+     ]
+    ],
+    "1": [
+     [
+      {
+       "kg": "59",
+       "r": "10"
+      },
+      {
+       "kg": "59",
+       "r": "10"
+      },
+      {
+       "kg": "59",
+       "r": "10"
+      },
+      {
+       "kg": "59",
+       "r": "10"
+      }
+     ]
+    ],
+    "2": [
+     [
+      {
+       "kg": "50",
+       "r": "12"
+      },
+      {
+       "kg": "60",
+       "r": "8"
+      },
+      {
+       "kg": "60",
+       "r": "7"
+      }
+     ]
+    ],
+    "3": [
+     [
+      {
+       "kg": "6,8",
+       "r": "12"
+      },
+      {
+       "kg": "9",
+       "r": "10"
+      },
+      {
+       "kg": "9",
+       "r": "10"
+      },
+      {
+       "kg": "9",
+       "r": "10"
+      }
+     ]
+    ],
+    "4": [
+     [
+      {
+       "kg": "31,5",
+       "r": "14"
+      },
+      {
+       "kg": "33,8",
+       "r": "14"
+      },
+      {
+       "kg": "33,8",
+       "r": "14"
+      }
+     ]
+    ],
+    "5": [
+     [
+      {
+       "kg": "4,5",
+       "r": "16"
+      },
+      {
+       "kg": "6,8/4,5",
+       "r": "10+6"
+      },
+      {
+       "kg": "6,8/4,5",
+       "r": "8+8"
+      }
+     ]
+    ],
+    "6": [
+     [
+      {
+       "kg": "20,8",
+       "r": "10"
+      },
+      {
+       "kg": "20,8",
+       "r": "10"
+      },
+      {
+       "kg": "20,8",
+       "r": "10"
+      },
+      {
+       "kg": "20,8",
+       "r": "10"
+      }
+     ]
+    ],
+    "7": [
+     [
+      {
+       "kg": "20",
+       "r": "12"
+      },
+      {
+       "kg": "22",
+       "r": "10"
+      },
+      {
+       "kg": "22",
+       "r": "10"
+      },
+      {
+       "kg": "22",
+       "r": "10"
+      }
+     ]
+    ]
+   },
+   "cr": {
+    "avis": "Bonne séance, 28 séries, avec des progrès sur le tirage, le vis-à-vis et le face pull. Le reste est stable par rapport au 26/12.",
+    "progression": "Par rapport au hors série du 26/12 : tirage 59 kg ×10 ×4 à deux mains (le 19/12 : 59 kg à 10/9/8/8), vis-à-vis 9 kg ×10 sur 3 séries (contre 6,8 kg ×12), face pull 33,8 kg ×14 (contre 31 kg ×12), développé barre 60 kg ×8 puis ×7 (une série de plus à 60), curl marteau 20,8 kg ×10 (contre 20 kg 12/10/10/10), extension identique (22 kg ×10). Tractions 10/10/8 (contre 10/10/10).",
+    "plus": "Tirage 59 kg ×10 sur les 4 séries, vis-à-vis passé à 9 kg, face pull +2,8 kg avec plus de reps.",
+    "moins": "Légère baisse aux tractions (8 à la dernière). Développé barre : rester à 60 kg tant que 2 séries à 8-10 ne sont pas propres (poignet droit, épaule gauche)."
    }
   }
  ],
